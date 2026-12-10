@@ -101,11 +101,11 @@
           <a href="#sec-2" class="px-2.5 py-1 rounded-md hover:bg-gray-100 hover:text-abra-dark whitespace-nowrap transition">2. Obra</a>
           <a href="#sec-3" class="px-2.5 py-1 rounded-md hover:bg-gray-100 hover:text-abra-dark whitespace-nowrap transition">3. Estreia</a>
           <a href="#sec-4" class="px-2.5 py-1 rounded-md hover:bg-gray-100 hover:text-abra-dark whitespace-nowrap transition">4. Categorias</a>
-          <a href="#sec-5" id="nav-sec-5" class="hidden px-2.5 py-1 rounded-md bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 whitespace-nowrap transition">5. Obra Adaptada</a>
-          <a href="#sec-6" class="px-2.5 py-1 rounded-md hover:bg-gray-100 hover:text-abra-dark whitespace-nowrap transition">6. Roteiristas</a>
-          <a href="#sec-7" class="px-2.5 py-1 rounded-md hover:bg-gray-100 hover:text-abra-dark whitespace-nowrap transition">7. Representantes</a>
-          <a href="#sec-8" class="px-2.5 py-1 rounded-md hover:bg-gray-100 hover:text-abra-dark whitespace-nowrap transition">8. Materiais</a>
-          <a href="#sec-9" class="px-2.5 py-1 rounded-md hover:bg-gray-100 hover:text-abra-dark whitespace-nowrap transition">9. Consentimento</a>
+          <a href="#sec-4-1" id="nav-sec-4-1" class="hidden px-2.5 py-1 rounded-md bg-amber-50 text-amber-800 border border-amber-200 hover:bg-amber-100 whitespace-nowrap transition">4.1 Obra Adaptada</a>
+          <a href="#sec-5" class="px-2.5 py-1 rounded-md hover:bg-gray-100 hover:text-abra-dark whitespace-nowrap transition">5. Roteiristas</a>
+          <a href="#sec-6" class="px-2.5 py-1 rounded-md hover:bg-gray-100 hover:text-abra-dark whitespace-nowrap transition">6. Representantes</a>
+          <a href="#sec-7" class="px-2.5 py-1 rounded-md hover:bg-gray-100 hover:text-abra-dark whitespace-nowrap transition">7. Materiais</a>
+          <a href="#sec-8" class="px-2.5 py-1 rounded-md hover:bg-gray-100 hover:text-abra-dark whitespace-nowrap transition">8. Consentimento</a>
         </div>
 
         <div class="hidden sm:flex items-center gap-2.5 shrink-0">
@@ -163,19 +163,19 @@
             Os dados serão acessados apenas pela Diretoria da ABRA, conforme LGPD.
           </p>
           <div class="pt-3 border-t border-amber-200/80 text-sm text-gray-800 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
-            <div>
-              <span class="font-semibold">Regulamento:</span>
-              <a href="https://drive.google.com/file/d/1xPNBA5KDO9ULeB7iQUHmf-oe3EQeA4Pz/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="text-abra-goldDark hover:text-abra-dark font-semibold underline underline-offset-2 ml-1 inline-flex items-center gap-1">
-                Acessar Regulamento
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+            <div class="inline-flex items-center flex-nowrap gap-1 whitespace-nowrap">
+              <span class="font-semibold whitespace-nowrap">Regulamento:</span>
+              <a href="https://drive.google.com/file/d/1xPNBA5KDO9ULeB7iQUHmf-oe3EQeA4Pz/view?usp=sharing" target="_blank" rel="noopener noreferrer" onclick="openExternalDocument(this.href, event)" class="text-abra-goldDark hover:text-abra-dark font-semibold underline underline-offset-2 ml-1 inline-flex items-center flex-nowrap gap-1 whitespace-nowrap">
+                <span>Acessar Regulamento</span>
+                <svg class="w-3.5 h-3.5 shrink-0 inline-block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
               </a>
             </div>
-            <div>
-              <span class="font-semibold">Política de Privacidade:</span>
-              <a href="https://drive.google.com/file/d/1a_av4inrzqgrCT77YmcSynq8LDTiByo2/view?usp=drive_link" target="_blank" rel="noopener noreferrer" onclick="window.open(this.href, '_blank', 'noopener,noreferrer'); return false;"class="text-indigo-700 underline hover:text-indigo-900 break-all">
-                Acessar Política
-                <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                </a>
+            <div class="inline-flex items-center flex-nowrap gap-1 whitespace-nowrap">
+              <span class="font-semibold whitespace-nowrap">Política de Privacidade:</span>
+              <a href="https://drive.google.com/file/d/1a_av4inrzqgrCT77YmcSynq8LDTiByo2/view?usp=drive_link" target="_blank" rel="noopener noreferrer" onclick="openExternalDocument(this.href, event)" class="text-abra-goldDark hover:text-abra-dark font-semibold underline underline-offset-2 ml-1 inline-flex items-center flex-nowrap gap-1 whitespace-nowrap cursor-pointer">
+                <span>Acessar Política de Privacidade</span>
+                <svg class="w-3.5 h-3.5 shrink-0 inline-block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+              </a>
             </div>
           </div>
         </div>
@@ -627,7 +627,7 @@
             <input type="file" id="estreia_comprovacao_file" name="estreia_comprovacao_file" accept="image/*,.pdf,application/pdf"
               class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-abra-gold file:text-abra-dark hover:file:bg-abra-goldLight border border-gray-300 bg-white rounded-xl p-1.5 cursor-pointer" />
             <p class="text-xs text-gray-600 mt-1.5">
-              Envie imagem ou PDF (borderô em salas de cinema, print de lançamento em VOD, festival/mostra ou plataforma de podcast).
+              Envie imagem ou PDF (borderô em salas de cinema, print de lançamento em VOD, festival/mostra ou plataforma de podcast). <strong class="text-abra-dark">Limite total de todos os anexos da inscrição: até 35 MB.</strong>
             </p>
             <div id="comprovacaoPreviewBox" class="mt-3"></div>
           </div>
@@ -652,13 +652,13 @@
         </div>
       </section>
 
-      <!-- SEÇÃO 5 — Obra adaptada (somente para categoria Roteiro Adaptado) -->
-      <section id="sec-5" class="hidden section-card bg-white rounded-2xl shadow-md border-2 border-abra-gold/60 overflow-hidden">
+      <!-- SEÇÃO 4.1 — Obra adaptada (somente para categoria Roteiro Adaptado) -->
+      <section id="sec-4-1" class="hidden section-card bg-white rounded-2xl shadow-md border-2 border-abra-gold/60 overflow-hidden">
         <div class="bg-abra-amberBg border-b border-amber-200 px-6 py-4 flex items-center justify-between gap-3">
           <div class="flex items-center gap-3">
-            <span class="w-7 h-7 rounded-lg bg-abra-gold text-abra-dark font-bold text-xs flex items-center justify-center">5</span>
+            <span class="px-2 h-7 rounded-lg bg-abra-gold text-abra-dark font-bold text-xs flex items-center justify-center">4.1</span>
             <div>
-              <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 5 — Obra adaptada (somente para categoria Roteiro Adaptado)</h2>
+              <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 4.1 — Obra adaptada (somente para categoria Roteiro Adaptado)</h2>
               <p class="text-xs text-amber-900">Obrigatório quando "2. Melhor Roteiro Adaptado" está selecionada</p>
             </div>
           </div>
@@ -716,13 +716,13 @@
         </div>
       </section>
 
-      <!-- SEÇÃO 6 — Autores/roteiristas -->
-      <section id="sec-6" class="section-card bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+      <!-- SEÇÃO 5 — Autores/roteiristas -->
+      <section id="sec-5" class="section-card bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
         <div class="bg-gray-50 border-b border-gray-200 px-6 py-4 flex items-center justify-between flex-wrap gap-3">
           <div class="flex items-center gap-3">
-            <span class="w-7 h-7 rounded-lg bg-abra-dark text-abra-goldLight font-bold text-xs flex items-center justify-center">6</span>
+            <span class="w-7 h-7 rounded-lg bg-abra-dark text-abra-goldLight font-bold text-xs flex items-center justify-center">5</span>
             <div>
-              <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 6 — Autores/roteiristas <span class="text-red-600">*</span></h2>
+              <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 5 — Autores/roteiristas <span class="text-red-600">*</span></h2>
               <p class="text-xs text-gray-500">Grupo repetível (pelo menos um)</p>
             </div>
           </div>
@@ -737,13 +737,13 @@
         </div>
       </section>
 
-      <!-- SEÇÃO 7 — Representante(s) da obra -->
-      <section id="sec-7" class="section-card bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+      <!-- SEÇÃO 6 — Representante(s) da obra -->
+      <section id="sec-6" class="section-card bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
         <div class="bg-gray-50 border-b border-gray-200 px-6 py-4 flex items-center justify-between flex-wrap gap-3">
           <div class="flex items-center gap-3">
-            <span class="w-7 h-7 rounded-lg bg-abra-dark text-abra-goldLight font-bold text-xs flex items-center justify-center">7</span>
+            <span class="w-7 h-7 rounded-lg bg-abra-dark text-abra-goldLight font-bold text-xs flex items-center justify-center">6</span>
             <div>
-              <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 7 — Representante(s) da obra <span class="text-red-600">*</span></h2>
+              <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 6 — Representante(s) da obra <span class="text-red-600">*</span></h2>
               <p class="text-xs text-gray-500">Grupo repetível (pelo menos um)</p>
             </div>
           </div>
@@ -758,34 +758,40 @@
         </div>
       </section>
 
-      <!-- SEÇÃO 8 — Acesso e materiais -->
-      <section id="sec-8" class="section-card bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
-        <div class="bg-gray-50 border-b border-gray-200 px-6 py-4 flex items-center gap-3">
-          <span class="w-7 h-7 rounded-lg bg-abra-dark text-abra-goldLight font-bold text-xs flex items-center justify-center">8</span>
-          <div>
-            <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 8 — Acesso e materiais</h2>
-            <p class="text-xs text-gray-500">Link de acesso, roteiro em PDF, stills horizontais e cartaz vertical</p>
+      <!-- SEÇÃO 7 — Acesso e materiais -->
+      <section id="sec-7" class="section-card bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+        <div class="bg-gray-50 border-b border-gray-200 px-6 py-4 flex items-center justify-between flex-wrap gap-2">
+          <div class="flex items-center gap-3">
+            <span class="w-7 h-7 rounded-lg bg-abra-dark text-abra-goldLight font-bold text-xs flex items-center justify-center">7</span>
+            <div>
+              <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 7 — Acesso e materiais</h2>
+              <p class="text-xs text-gray-500">Link de acesso, roteiro em PDF, stills horizontais e cartaz vertical</p>
+            </div>
           </div>
+          <span id="totalFilesSizeBadge" class="px-3 py-1 rounded-full bg-gray-200 text-gray-800 text-xs font-semibold tabular-nums">
+            Total anexos: 0 KB / 35 MB
+          </span>
         </div>
 
         <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="md:col-span-2">
             <label for="mat_link" class="block text-sm font-semibold text-gray-800 mb-1.5">
-              Link para assistir/escutar à obra/roteiro <span class="text-red-600">*</span>
+              Link para assistir/escutar à obra/roteiro <span id="matLinkReqIndicator" class="text-gray-500 font-normal">(opcional — obrigatório apenas para Curta-metragem)</span>
             </label>
-            <input type="url" id="mat_link" name="mat_link" required placeholder="https://..."
+            <input type="url" id="mat_link" name="mat_link" placeholder="https://..."
               class="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
-            <p class="text-xs text-gray-600 mt-1.5 leading-relaxed">
-              Link da obra ou do roteiro com senha para visualização das associadas da ABRA para votação. Para séries/podcasts, preferencialmente link com ao menos o Piloto. Para curtas, o link será disponibilizado à Cardume para seleção dos finalistas.
+            <p id="matLinkHelpText" class="text-xs text-gray-600 mt-1.5 leading-relaxed">
+              Obrigatório apenas quando o formato da obra for <strong>Curta-metragem</strong> (o link será disponibilizado à Cardume para seleção dos finalistas). Para demais formatos, é opcional. Para séries/podcasts, preferencialmente link com ao menos o Piloto.
             </p>
           </div>
 
           <div>
             <label for="mat_senha" class="block text-sm font-semibold text-gray-800 mb-1.5">
-              Senha de acesso <span class="text-red-600">*</span>
+              Senha de acesso <span id="matSenhaReqIndicator" class="text-gray-500 font-normal">(opcional — obrigatório apenas para Curta-metragem)</span>
             </label>
-            <input type="text" id="mat_senha" name="mat_senha" required placeholder="Senha de acesso"
+            <input type="text" id="mat_senha" name="mat_senha" placeholder="Senha de acesso"
               class="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
+            <p class="text-xs text-gray-500 mt-1">Obrigatória apenas quando o formato da obra for <strong>Curta-metragem</strong>.</p>
           </div>
 
           <div>
@@ -794,6 +800,9 @@
             </label>
             <input type="file" id="mat_roteiro_pdf" name="mat_roteiro_pdf" accept=".pdf,application/pdf"
               class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-abra-dark file:text-abra-goldLight hover:file:bg-abra-slate border border-gray-300 rounded-xl p-1.5 cursor-pointer" />
+            <p class="text-xs text-gray-600 mt-1.5">
+              <strong class="text-abra-dark">Limite total de todos os anexos da inscrição: até 35 MB.</strong>
+            </p>
             <div id="pdfFilePreview" class="hidden mt-2 flex items-center justify-between px-3 py-1.5 rounded-lg bg-gray-100 text-xs text-gray-700">
               <span id="pdfFileName" class="truncate font-medium"></span>
               <button type="button" onclick="clearPdfFile()" class="text-red-600 hover:underline ml-2 shrink-0 cursor-pointer">Remover</button>
@@ -812,7 +821,7 @@
             <input type="file" id="mat_stills" name="mat_stills" accept="image/*" multiple
               class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-abra-gold file:text-abra-dark hover:file:bg-abra-goldLight border border-gray-300 bg-white rounded-xl p-1.5 cursor-pointer" />
             <p class="text-xs text-gray-600 mt-1.5">
-              3840×2160 (100 dpi) ou 1920×1248 (300 dpi) — até 3 imagens.
+              3840×2160 (100 dpi) ou 1920×1248 (300 dpi) — até 3 imagens. <strong class="text-abra-dark">Limite total de todos os anexos da inscrição: até 35 MB.</strong>
             </p>
             <div id="stillsPreviewGrid" class="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-3"></div>
           </div>
@@ -829,7 +838,7 @@
             <input type="file" id="mat_cartaz" name="mat_cartaz" accept="image/*"
               class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-abra-gold file:text-abra-dark hover:file:bg-abra-goldLight border border-gray-300 bg-white rounded-xl p-1.5 cursor-pointer" />
             <p class="text-xs text-gray-600 mt-1.5">
-              Mesmas especificações, em orientação vertical.
+              Mesmas especificações, em orientação vertical. <strong class="text-abra-dark">Limite total de todos os anexos da inscrição: até 35 MB.</strong>
             </p>
             <div id="cartazPreviewBox" class="mt-3"></div>
           </div>
@@ -844,12 +853,12 @@
         </div>
       </section>
 
-      <!-- SEÇÃO 9 — Consentimento e declaração de acordo -->
-      <section id="sec-9" class="section-card bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
+      <!-- SEÇÃO 8 — Consentimento e declaração de acordo -->
+      <section id="sec-8" class="section-card bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
         <div class="bg-gray-50 border-b border-gray-200 px-6 py-4 flex items-center gap-3">
-          <span class="w-7 h-7 rounded-lg bg-abra-dark text-abra-goldLight font-bold text-xs flex items-center justify-center">9</span>
+          <span class="w-7 h-7 rounded-lg bg-abra-dark text-abra-goldLight font-bold text-xs flex items-center justify-center">8</span>
           <div>
-            <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 9 — Consentimento e declaração de acordo <span class="text-red-600">*</span></h2>
+            <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 8 — Consentimento e declaração de acordo <span class="text-red-600">*</span></h2>
             <p class="text-xs text-gray-500">Declarações obrigatórias para conclusão da inscrição</p>
           </div>
         </div>
@@ -891,24 +900,6 @@
   <footer class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-8 text-center text-xs text-gray-500">
     <p>10º Prêmio ABRA de Roteiro — Associação Brasileira de Autores Roteiristas · Prazo: 25/01/2027.</p>
   </footer>
-
-  <!-- MODAL: Política de Privacidade -->
-  <div id="infoModal" class="hidden fixed inset-0 z-50 bg-black/60 backdrop-blur-xs flex items-center justify-center p-4">
-    <div class="bg-white rounded-2xl max-w-xl w-full shadow-2xl border border-gray-200 overflow-hidden">
-      <div class="bg-abra-dark px-6 py-4 flex items-center justify-between text-white">
-        <h3 id="infoModalTitle" class="font-serif text-lg font-bold">Política de Privacidade e LGPD</h3>
-        <button type="button" onclick="closeInfoModal()" class="text-gray-400 hover:text-white p-1 cursor-pointer">
-          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
-        </button>
-      </div>
-      <div id="infoModalBody" class="p-6 text-sm text-gray-700 space-y-3 max-h-[70vh] overflow-y-auto leading-relaxed"></div>
-      <div class="bg-gray-50 px-6 py-3.5 border-t border-gray-200 flex justify-end">
-        <button type="button" onclick="closeInfoModal()" class="px-5 py-2 rounded-xl bg-abra-dark text-white text-xs font-semibold hover:bg-abra-slate transition cursor-pointer">
-          Fechar
-        </button>
-      </div>
-    </div>
-  </div>
 
   <!-- MODAL: Resumo, Protocolo e Exportação JSON -->
   <div id="summaryModal" class="hidden fixed inset-0 z-50 bg-black/75 backdrop-blur-xs flex items-center justify-center p-3 sm:p-6">
@@ -1007,10 +998,10 @@
     ];
 
     let uploadedState = {
-      comprovacao: null, // { file, name, sizeBytes, sizeLabel, mimeType, url, simulated? }
-      pdf: null,         // { file, name, sizeBytes, sizeLabel, mimeType, simulated? }
-      stills: [],        // Array of { file, name, sizeBytes, mimeType, url, simulated? }
-      cartaz: null       // { file, name, sizeBytes, sizeLabel, mimeType, url, simulated? }
+      comprovacao: null,
+      pdf: null,
+      stills: [],
+      cartaz: null
     };
 
     let roteiristaCounter = 0;
@@ -1022,8 +1013,57 @@
       addRoteirista();
       addRepresentante();
       setupEventListeners();
+      updateSection7LinkSenhaRequirement();
+      updateTotalFilesBadge();
       updateProgress();
     });
+
+    function openExternalDocument(url, event) {
+      if (event) event.preventDefault();
+      try {
+        const win = window.open(url, '_blank', 'noopener,noreferrer');
+        if (!win) {
+          if (window.top && window.top !== window) {
+            window.top.location.href = url;
+          } else {
+            window.location.href = url;
+          }
+        }
+      } catch (e) {
+        window.location.href = url;
+      }
+      return false;
+    }
+
+    function isShortFilmFormat() {
+      return document.getElementById('obra_formato').value === 'Curta-metragem';
+    }
+
+    function updateSection7LinkSenhaRequirement() {
+      const isShort = isShortFilmFormat();
+      const linkReq = document.getElementById('matLinkReqIndicator');
+      const senhaReq = document.getElementById('matSenhaReqIndicator');
+      const linkInput = document.getElementById('mat_link');
+      const senhaInput = document.getElementById('mat_senha');
+
+      if (isShort) {
+        linkReq.className = 'text-red-600 font-bold';
+        linkReq.textContent = '*';
+        senhaReq.className = 'text-red-600 font-bold';
+        senhaReq.textContent = '*';
+        linkInput.setAttribute('required', 'required');
+        senhaInput.setAttribute('required', 'required');
+      } else {
+        linkReq.className = 'text-gray-500 font-normal';
+        linkReq.textContent = '(opcional — obrigatório apenas para Curta-metragem)';
+        senhaReq.className = 'text-gray-500 font-normal';
+        senhaReq.textContent = '(opcional — obrigatório apenas para Curta-metragem)';
+        linkInput.removeAttribute('required');
+        senhaInput.removeAttribute('required');
+        clearFieldError(linkInput);
+        clearFieldError(senhaInput);
+      }
+    }
 
     function renderCategorias() {
       const grid = document.getElementById('categoriasGrid');
@@ -1076,6 +1116,7 @@
         ['podcast_num_episodios', 'podcast_duracao_media'].forEach(id => clearFieldError(document.getElementById(id)));
       }
 
+      updateSection7LinkSenhaRequirement();
       updateAllRoteiristaConditionals();
       updateProgress();
     }
@@ -1103,15 +1144,15 @@
       }
 
       const isAdaptado = checked.some(cb => cb.dataset.catId === '2');
-      const sec5 = document.getElementById('sec-5');
-      const navSec5 = document.getElementById('nav-sec-5');
+      const sec41 = document.getElementById('sec-4-1');
+      const navSec41 = document.getElementById('nav-sec-4-1');
 
       if (isAdaptado) {
-        sec5.classList.remove('hidden');
-        navSec5.classList.remove('hidden');
+        sec41.classList.remove('hidden');
+        navSec41.classList.remove('hidden');
       } else {
-        sec5.classList.add('hidden');
-        navSec5.classList.add('hidden');
+        sec41.classList.add('hidden');
+        navSec41.classList.add('hidden');
         ['orig_titulo', 'orig_autoria', 'orig_ano'].forEach(id => clearFieldError(document.getElementById(id)));
       }
       updateProgress();
@@ -1372,6 +1413,7 @@
       };
       renderComprovacaoPreview();
       clearContainerError(document.getElementById('wrap_estreia_comprovacao'));
+      updateTotalFilesBadge();
       updateProgress();
     }
 
@@ -1405,6 +1447,7 @@
       uploadedState.comprovacao = null;
       document.getElementById('estreia_comprovacao_file').value = '';
       renderComprovacaoPreview();
+      updateTotalFilesBadge();
       updateProgress();
     }
 
@@ -1420,6 +1463,7 @@
         simulated: false
       };
       renderPdfPreview();
+      updateTotalFilesBadge();
     }
 
     function renderPdfPreview() {
@@ -1438,6 +1482,7 @@
       uploadedState.pdf = null;
       document.getElementById('mat_roteiro_pdf').value = '';
       renderPdfPreview();
+      updateTotalFilesBadge();
     }
 
     function handleStillsUpload(e) {
@@ -1453,6 +1498,7 @@
       }));
       renderStillsPreview();
       clearContainerError(document.getElementById('wrap_mat_stills'));
+      updateTotalFilesBadge();
       updateProgress();
     }
 
@@ -1484,6 +1530,7 @@
       uploadedState.stills.splice(index, 1);
       if (uploadedState.stills.length === 0) document.getElementById('mat_stills').value = '';
       renderStillsPreview();
+      updateTotalFilesBadge();
       updateProgress();
     }
 
@@ -1500,6 +1547,7 @@
       };
       renderCartazPreview();
       clearContainerError(document.getElementById('wrap_mat_cartaz'));
+      updateTotalFilesBadge();
       updateProgress();
     }
 
@@ -1529,6 +1577,7 @@
       uploadedState.cartaz = null;
       document.getElementById('mat_cartaz').value = '';
       renderCartazPreview();
+      updateTotalFilesBadge();
       updateProgress();
     }
 
@@ -1539,6 +1588,20 @@
       if (uploadedState.cartaz?.sizeBytes) total += uploadedState.cartaz.sizeBytes;
       (uploadedState.stills || []).forEach(s => { if (s.sizeBytes) total += s.sizeBytes; });
       return total;
+    }
+
+    function updateTotalFilesBadge() {
+      const badge = document.getElementById('totalFilesSizeBadge');
+      if (!badge) return;
+      const total = getTotalUploadedBytes();
+      badge.textContent = `Total anexos: ${formatBytes(total)} / 35 MB`;
+      if (total > MAX_TOTAL_FILES_BYTES) {
+        badge.className = 'px-3 py-1 rounded-full bg-red-100 text-red-800 border border-red-300 text-xs font-bold tabular-nums';
+      } else if (total > 0) {
+        badge.className = 'px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold tabular-nums';
+      } else {
+        badge.className = 'px-3 py-1 rounded-full bg-gray-200 text-gray-800 text-xs font-semibold tabular-nums';
+      }
     }
 
     function formatBytes(bytes) {
@@ -1753,7 +1816,7 @@
         errors.push(grid);
       }
 
-      // Seção 5
+      // Seção 4.1
       const isAdaptado = Array.from(checkedCats).some(cb => cb.dataset.catId === '2');
       if (isAdaptado) {
         checkText('orig_titulo', 'Título da obra original');
@@ -1761,7 +1824,7 @@
         checkText('orig_ano', 'Ano da obra original');
       }
 
-      // Seção 6
+      // Seção 5
       document.querySelectorAll('#roteiristasContainer .roteirista-item').forEach(card => {
         const credito = card.querySelector('.rot-credito');
         const funcao = card.querySelector('.rot-funcao');
@@ -1780,7 +1843,7 @@
         }
       });
 
-      // Seção 7
+      // Seção 6
       document.querySelectorAll('#representantesContainer .representante-item').forEach(card => {
         const nome = card.querySelector('.rep-nome');
         const cargo = card.querySelector('.rep-cargo');
@@ -1798,11 +1861,18 @@
         }
       });
 
-      // Seção 8
+      // Seção 7
       const linkEl = document.getElementById('mat_link');
-      if (!linkEl.value.trim()) { showFieldError(linkEl, 'Link obrigatório.'); errors.push(linkEl); }
-      else if (!isValidUrl(linkEl.value)) { showFieldError(linkEl, 'Informe uma URL válida (http/https).'); errors.push(linkEl); }
-      checkText('mat_senha', 'Senha de acesso');
+      const senhaEl = document.getElementById('mat_senha');
+      if (isShortFilmFormat()) {
+        if (!linkEl.value.trim()) { showFieldError(linkEl, 'Link obrigatório para Curta-metragem.'); errors.push(linkEl); }
+        else if (!isValidUrl(linkEl.value)) { showFieldError(linkEl, 'Informe uma URL válida (http/https).'); errors.push(linkEl); }
+        checkText('mat_senha', 'Senha de acesso');
+      } else if (linkEl.value.trim() && !isValidUrl(linkEl.value)) {
+        showFieldError(linkEl, 'Informe uma URL válida (http/https) ou deixe em branco.');
+        errors.push(linkEl);
+      }
+
       if (uploadedState.stills.length < 3) {
         const wrap = document.getElementById('wrap_mat_stills');
         showContainerError(wrap, `Selecione 3 imagens horizontais (atual: ${uploadedState.stills.length}).`);
@@ -1814,7 +1884,7 @@
         errors.push(wrap);
       }
 
-      // Seção 9
+      // Seção 8
       if (!document.getElementById('consent_1').checked) {
         const wrap = document.getElementById('wrap_consent_1');
         showContainerError(wrap, 'Aceite obrigatório do Regulamento e Política de Privacidade/LGPD.');
@@ -1848,7 +1918,8 @@
       if (document.getElementById('estreia_veiculo').value) done++;
       if (uploadedState.comprovacao) done++;
       if (document.querySelectorAll('.cat-checkbox:checked').length > 0) done++;
-      if (document.getElementById('mat_link').value.trim() && uploadedState.stills.length >= 3 && uploadedState.cartaz) done++;
+      const linkOk = !isShortFilmFormat() || Boolean(document.getElementById('mat_link').value.trim());
+      if (linkOk && uploadedState.stills.length >= 3 && uploadedState.cartaz) done++;
       if (document.getElementById('consent_1').checked) done++;
       if (document.getElementById('consent_2').checked) done++;
 
@@ -1977,16 +2048,16 @@
           comprovanteExibicao: comprovanteB64
         },
         secao4_categorias: checkedCats,
-        secao5_obraAdaptada: isAdaptado ? {
+        secao4_1_obraAdaptada: isAdaptado ? {
           tituloOriginal: document.getElementById('orig_titulo').value.trim(),
           autoriaOriginal: document.getElementById('orig_autoria').value.trim(),
           anoOriginal: Number(document.getElementById('orig_ano').value),
           tipoOriginal: document.getElementById('orig_tipo').value || '',
           observacoes: document.getElementById('orig_observacoes').value.trim() || ''
         } : null,
-        secao6_roteiristas: roteiristas,
-        secao7_representantes: representantes,
-        secao8_materiais: {
+        secao5_roteiristas: roteiristas,
+        secao6_representantes: representantes,
+        secao7_materiais: {
           link: document.getElementById('mat_link').value.trim(),
           senha: document.getElementById('mat_senha').value.trim(),
           roteiroPdf: pdfB64,
@@ -1994,7 +2065,7 @@
           cartazVertical: cartazB64,
           observacoes: document.getElementById('mat_observacoes').value.trim() || ''
         },
-        secao9_consentimentos: {
+        secao8_consentimentos: {
           declaracao1: document.getElementById('consent_1').checked,
           declaracao2: document.getElementById('consent_2').checked
         }
@@ -2089,13 +2160,13 @@
       visual.innerHTML = `
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div class="p-4 rounded-xl bg-gray-50 border border-gray-200">
-            <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">1. Responsável</h4>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">Seção 1 — Responsável</h4>
             <p class="font-bold text-gray-900">${escapeHtml(data.secao1_responsavel.nome)}</p>
             <p class="text-xs text-gray-600">${escapeHtml(data.secao1_responsavel.cargo)} · ${escapeHtml(data.secao1_responsavel.produtora)}</p>
             <p class="text-xs text-gray-600 mt-1">${escapeHtml(data.secao1_responsavel.email)} · ${escapeHtml(data.secao1_responsavel.telefone)}</p>
           </div>
           <div class="p-4 rounded-xl bg-gray-50 border border-gray-200">
-            <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">3. Estreia e Veículo</h4>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">Seção 3 — Estreia e Veículo</h4>
             <p class="font-bold text-gray-900">${escapeHtml(data.secao3_estreia.nomeVeiculo)} (${escapeHtml(data.secao3_estreia.veiculo)})</p>
             <p class="text-xs text-gray-600">Data: ${escapeHtml(data.secao3_estreia.data)} · Em 2026: ${escapeHtml(data.secao3_estreia.estreou2026)}</p>
             <p class="text-xs text-gray-600 mt-1">Comprovante: <strong>${escapeHtml(data.secao3_estreia.comprovanteExibicao?.name || '')}</strong></p>
@@ -2103,25 +2174,25 @@
         </div>
 
         <div class="p-4 rounded-xl bg-gray-50 border border-gray-200">
-          <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">2. Obra</h4>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">Seção 2 — Obra</h4>
           <p class="font-bold text-gray-900">${escapeHtml(data.secao2_obra.titulo)} <span class="text-xs font-normal text-gray-600">(${escapeHtml(data.secao2_obra.formato)} · UF: ${escapeHtml(data.secao2_obra.uf)})</span></p>
           <p class="text-xs text-gray-600 mt-1">CPB/Acordo: ${escapeHtml(data.secao2_obra.cpb)}</p>
         </div>
 
         <div class="p-4 rounded-xl bg-amber-50/70 border border-amber-200">
-          <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">4. Categorias (${data.secao4_categorias.length})</h4>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">Seção 4 — Categorias (${data.secao4_categorias.length})</h4>
           <p class="text-xs font-semibold text-gray-900">${escapeHtml(data.secao4_categorias.join(' · '))}</p>
+          ${data.secao4_1_obraAdaptada ? `<p class="text-xs text-gray-700 mt-1.5"><strong>Seção 4.1 — Obra Adaptada:</strong> ${escapeHtml(data.secao4_1_obraAdaptada.tituloOriginal)} (${escapeHtml(data.secao4_1_obraAdaptada.autoriaOriginal)}, ${escapeHtml(data.secao4_1_obraAdaptada.anoOriginal)})</p>` : ''}
         </div>
 
         <div class="p-4 rounded-xl bg-gray-50 border border-gray-200 text-xs space-y-1">
-          <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">6, 7 e 8. Equipe e Materiais</h4>
-          <p><strong>Roteiristas:</strong> ${escapeHtml(data.secao6_roteiristas.map(r => `${r.nomeArtistico} (${r.funcao})`).join(' | '))}</p>
-          <p><strong>Representantes:</strong> ${escapeHtml(data.secao7_representantes.map(rep => `${rep.nome} (${rep.cargo})`).join(' | '))}</p>
-          <p><strong>Link:</strong> ${escapeHtml(data.secao8_materiais.link)} · <strong>Stills:</strong> ${data.secao8_materiais.stillsHorizontais.length} · <strong>Cartaz:</strong> ${escapeHtml(data.secao8_materiais.cartazVertical?.name || '')}</p>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">Seções 5, 6 e 7 — Equipe e Materiais</h4>
+          <p><strong>Seção 5 — Roteiristas:</strong> ${escapeHtml(data.secao5_roteiristas.map(r => `${r.nomeArtistico} (${r.funcao})`).join(' | '))}</p>
+          <p><strong>Seção 6 — Representantes:</strong> ${escapeHtml(data.secao6_representantes.map(rep => `${rep.nome} (${rep.cargo})`).join(' | '))}</p>
+          <p><strong>Seção 7 — Materiais:</strong> Link: ${escapeHtml(data.secao7_materiais.link || 'Não informado')} · Stills: ${data.secao7_materiais.stillsHorizontais.length} · Cartaz: ${escapeHtml(data.secao7_materiais.cartazVertical?.name || '')}</p>
         </div>
       `;
 
-      // For JSON display, avoid huge Base64 strings if large or show clean payload
       const displayJson = JSON.stringify(data, (key, val) => {
         if (key === 'base64' && typeof val === 'string' && val.length > 120) {
           return `${val.slice(0, 80)}... [Base64 ${val.length} chars]`;
@@ -2184,22 +2255,6 @@
       a.click();
       document.body.removeChild(a);
       URL.revokeObjectURL(url);
-    }
-
-    function openInfoModal(type) {
-      const modal = document.getElementById('infoModal');
-      const title = document.getElementById('infoModalTitle');
-      const body = document.getElementById('infoModalBody');
-      title.textContent = 'Política de Privacidade e LGPD — 10º Prêmio ABRA';
-      body.innerHTML = `
-        <p>Os dados informados neste formulário serão acessados apenas pela Diretoria da ABRA, conforme a Lei Geral de Proteção de Dados (LGPD — Lei nº 13.709/2018), exclusivamente para organização, validação, curadoria, votação e comunicações relativas ao 10º Prêmio ABRA de Roteiro.</p>
-        <p>Para mais detalhes sobre elegibilidade, prazos e regras de participação, consulte o Regulamento oficial na Seção 0.</p>
-      `;
-      modal.classList.remove('hidden');
-    }
-
-    function closeInfoModal() {
-      document.getElementById('infoModal').classList.add('hidden');
     }
 
     function fillSampleData() {
@@ -2317,6 +2372,7 @@
       document.getElementById('consent_1').checked = true;
       document.getElementById('consent_2').checked = true;
 
+      updateTotalFilesBadge();
       updateProgress();
       showToast('Dados de exemplo preenchidos.');
     }
@@ -2347,6 +2403,7 @@
       renderStillsPreview();
       renderCartazPreview();
 
+      updateTotalFilesBadge();
       updateProgress();
       showToast('Formulário limpo.');
     }
