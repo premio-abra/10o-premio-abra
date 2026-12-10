@@ -162,17 +162,25 @@
           <p>
             Os dados serão acessados apenas pela Diretoria da ABRA, conforme LGPD.
           </p>
-          <div class="pt-3 border-t border-amber-200/80 text-sm text-gray-800 flex flex-col sm:flex-row sm:items-center gap-2 sm:gap-6">
-            <div class="inline-flex items-center flex-nowrap gap-1 whitespace-nowrap">
-              <span class="font-semibold whitespace-nowrap">Regulamento:</span>
-              <a href="https://drive.google.com/file/d/1xPNBA5KDO9ULeB7iQUHmf-oe3EQeA4Pz/view?usp=sharing" target="_blank" rel="noopener noreferrer" onclick="openExternalDocument(this.href, event)" class="text-abra-goldDark hover:text-abra-dark font-semibold underline underline-offset-2 ml-1 inline-flex items-center flex-nowrap gap-1 whitespace-nowrap">
+          <div class="pt-3 border-t border-amber-200/80 text-sm text-gray-800 flex flex-col sm:flex-row sm:items-center gap-3 sm:gap-8">
+            <div class="inline-flex items-center flex-wrap gap-1.5">
+              <span class="font-semibold">Regulamento:</span>
+              <a href="https://drive.google.com/file/d/1xPNBA5KDO9ULeB7iQUHmf-oe3EQeA4Pz/view?usp=sharing"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 onclick="openExternalLink(event, this.href)"
+                 class="text-abra-goldDark hover:text-abra-dark font-semibold underline underline-offset-2 inline-flex items-center gap-1 whitespace-nowrap shrink-0">
                 <span>Acessar Regulamento</span>
                 <svg class="w-3.5 h-3.5 shrink-0 inline-block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
               </a>
             </div>
-            <div class="inline-flex items-center flex-nowrap gap-1 whitespace-nowrap">
-              <span class="font-semibold whitespace-nowrap">Política de Privacidade:</span>
-              <a href="https://drive.google.com/file/d/1a_av4inrzqgrCT77YmcSynq8LDTiByo2/view?usp=drive_link" target="_blank" rel="noopener noreferrer" onclick="openExternalDocument(this.href, event)" class="text-abra-goldDark hover:text-abra-dark font-semibold underline underline-offset-2 ml-1 inline-flex items-center flex-nowrap gap-1 whitespace-nowrap cursor-pointer">
+            <div class="inline-flex items-center flex-wrap gap-1.5">
+              <span class="font-semibold">Política de Privacidade:</span>
+              <a href="https://drive.google.com/file/d/1a_av4inrzqgrCT77YmcSynq8LDTiByo2/view?usp=drive_link"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 onclick="openExternalLink(event, this.href)"
+                 class="text-abra-goldDark hover:text-abra-dark font-semibold underline underline-offset-2 inline-flex items-center gap-1 whitespace-nowrap shrink-0">
                 <span>Acessar Política de Privacidade</span>
                 <svg class="w-3.5 h-3.5 shrink-0 inline-block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
               </a>
@@ -627,7 +635,10 @@
             <input type="file" id="estreia_comprovacao_file" name="estreia_comprovacao_file" accept="image/*,.pdf,application/pdf"
               class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-abra-gold file:text-abra-dark hover:file:bg-abra-goldLight border border-gray-300 bg-white rounded-xl p-1.5 cursor-pointer" />
             <p class="text-xs text-gray-600 mt-1.5">
-              Envie imagem ou PDF (borderô em salas de cinema, print de lançamento em VOD, festival/mostra ou plataforma de podcast). <strong class="text-abra-dark">Limite total de todos os anexos da inscrição: até 35 MB.</strong>
+              Envie imagem ou PDF (borderô em salas de cinema, print de lançamento em VOD, festival/mostra ou plataforma de podcast).
+            </p>
+            <p class="upload-size-limit-notice text-xs text-amber-800 font-medium mt-1">
+              Aviso: o limite total de todos os arquivos anexados no formulário é de 35 MB (0,0 MB / 35,0 MB utilizados).
             </p>
             <div id="comprovacaoPreviewBox" class="mt-3"></div>
           </div>
@@ -656,7 +667,7 @@
       <section id="sec-4-1" class="hidden section-card bg-white rounded-2xl shadow-md border-2 border-abra-gold/60 overflow-hidden">
         <div class="bg-abra-amberBg border-b border-amber-200 px-6 py-4 flex items-center justify-between gap-3">
           <div class="flex items-center gap-3">
-            <span class="px-2 h-7 rounded-lg bg-abra-gold text-abra-dark font-bold text-xs flex items-center justify-center">4.1</span>
+            <span class="w-7 h-7 rounded-lg bg-abra-gold text-abra-dark font-bold text-xs flex items-center justify-center">4.1</span>
             <div>
               <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 4.1 — Obra adaptada (somente para categoria Roteiro Adaptado)</h2>
               <p class="text-xs text-amber-900">Obrigatório quando "2. Melhor Roteiro Adaptado" está selecionada</p>
@@ -760,48 +771,48 @@
 
       <!-- SEÇÃO 7 — Acesso e materiais -->
       <section id="sec-7" class="section-card bg-white rounded-2xl shadow-sm border border-gray-200 overflow-hidden">
-        <div class="bg-gray-50 border-b border-gray-200 px-6 py-4 flex items-center justify-between flex-wrap gap-2">
-          <div class="flex items-center gap-3">
-            <span class="w-7 h-7 rounded-lg bg-abra-dark text-abra-goldLight font-bold text-xs flex items-center justify-center">7</span>
-            <div>
-              <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 7 — Acesso e materiais</h2>
-              <p class="text-xs text-gray-500">Link de acesso, roteiro em PDF, stills horizontais e cartaz vertical</p>
-            </div>
+        <div class="bg-gray-50 border-b border-gray-200 px-6 py-4 flex items-center gap-3">
+          <span class="w-7 h-7 rounded-lg bg-abra-dark text-abra-goldLight font-bold text-xs flex items-center justify-center">7</span>
+          <div>
+            <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 7 — Acesso e materiais</h2>
+            <p class="text-xs text-gray-500">Link de acesso, roteiro em PDF, stills horizontais e cartaz vertical</p>
           </div>
-          <span id="totalFilesSizeBadge" class="px-3 py-1 rounded-full bg-gray-200 text-gray-800 text-xs font-semibold tabular-nums">
-            Total anexos: 0 KB / 35 MB
-          </span>
         </div>
 
         <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="md:col-span-2">
             <label for="mat_link" class="block text-sm font-semibold text-gray-800 mb-1.5">
-              Link para assistir/escutar à obra/roteiro <span id="matLinkReqIndicator" class="text-gray-500 font-normal">(opcional — obrigatório apenas para Curta-metragem)</span>
+              Link para assistir/escutar à obra/roteiro <span id="mat_link_req_star" class="text-red-600 hidden">*</span>
             </label>
             <input type="url" id="mat_link" name="mat_link" placeholder="https://..."
               class="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
-            <p id="matLinkHelpText" class="text-xs text-gray-600 mt-1.5 leading-relaxed">
-              Obrigatório apenas quando o formato da obra for <strong>Curta-metragem</strong> (o link será disponibilizado à Cardume para seleção dos finalistas). Para demais formatos, é opcional. Para séries/podcasts, preferencialmente link com ao menos o Piloto.
+            <p id="mat_link_req_hint" class="text-xs text-amber-800 font-medium mt-1">
+              Obrigatório apenas quando o formato da obra selecionado na Seção 2 for "Curta-metragem".
+            </p>
+            <p class="text-xs text-gray-600 mt-1 leading-relaxed">
+              Link da obra ou do roteiro com senha para visualização das associadas da ABRA para votação. Para séries/podcasts, preferencialmente link com ao menos o Piloto. Para curtas, o link será disponibilizado à Cardume para seleção dos finalistas.
             </p>
           </div>
 
           <div>
             <label for="mat_senha" class="block text-sm font-semibold text-gray-800 mb-1.5">
-              Senha de acesso <span id="matSenhaReqIndicator" class="text-gray-500 font-normal">(opcional — obrigatório apenas para Curta-metragem)</span>
+              Senha de acesso <span id="mat_senha_req_star" class="text-red-600 hidden">*</span>
             </label>
             <input type="text" id="mat_senha" name="mat_senha" placeholder="Senha de acesso"
               class="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
-            <p class="text-xs text-gray-500 mt-1">Obrigatória apenas quando o formato da obra for <strong>Curta-metragem</strong>.</p>
+            <p id="mat_senha_req_hint" class="text-xs text-amber-800 font-medium mt-1">
+              Obrigatório apenas quando o formato da obra for "Curta-metragem".
+            </p>
           </div>
 
-          <div>
+          <div class="p-4 rounded-xl border border-gray-200 bg-gray-50/60" id="wrap_mat_roteiro_pdf">
             <label for="mat_roteiro_pdf" class="block text-sm font-semibold text-gray-800 mb-1.5">
               Roteiro em PDF <span class="text-gray-400 font-normal">(opcional)</span>
             </label>
             <input type="file" id="mat_roteiro_pdf" name="mat_roteiro_pdf" accept=".pdf,application/pdf"
-              class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-abra-dark file:text-abra-goldLight hover:file:bg-abra-slate border border-gray-300 rounded-xl p-1.5 cursor-pointer" />
-            <p class="text-xs text-gray-600 mt-1.5">
-              <strong class="text-abra-dark">Limite total de todos os anexos da inscrição: até 35 MB.</strong>
+              class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-abra-dark file:text-abra-goldLight hover:file:bg-abra-slate border border-gray-300 bg-white rounded-xl p-1.5 cursor-pointer" />
+            <p class="upload-size-limit-notice text-xs text-amber-800 font-medium mt-1.5">
+              Aviso: o limite total de todos os arquivos anexados no formulário é de 35 MB (0,0 MB / 35,0 MB utilizados).
             </p>
             <div id="pdfFilePreview" class="hidden mt-2 flex items-center justify-between px-3 py-1.5 rounded-lg bg-gray-100 text-xs text-gray-700">
               <span id="pdfFileName" class="truncate font-medium"></span>
@@ -821,7 +832,10 @@
             <input type="file" id="mat_stills" name="mat_stills" accept="image/*" multiple
               class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-abra-gold file:text-abra-dark hover:file:bg-abra-goldLight border border-gray-300 bg-white rounded-xl p-1.5 cursor-pointer" />
             <p class="text-xs text-gray-600 mt-1.5">
-              3840×2160 (100 dpi) ou 1920×1248 (300 dpi) — mínimo de 1 e máximo de 3 imagens (limite total de anexos: 35 MB).
+              3840×2160 (100 dpi) ou 1920×1248 (300 dpi) — no mínimo 1 e no máximo 3 imagens.
+            </p>
+            <p class="upload-size-limit-notice text-xs text-amber-800 font-medium mt-1">
+              Aviso: o limite total de todos os arquivos anexados no formulário é de 35 MB (0,0 MB / 35,0 MB utilizados).
             </p>
             <div id="stillsPreviewGrid" class="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-3"></div>
           </div>
@@ -838,7 +852,10 @@
             <input type="file" id="mat_cartaz" name="mat_cartaz" accept="image/*"
               class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-abra-gold file:text-abra-dark hover:file:bg-abra-goldLight border border-gray-300 bg-white rounded-xl p-1.5 cursor-pointer" />
             <p class="text-xs text-gray-600 mt-1.5">
-              Mesmas especificações, em orientação vertical. <strong class="text-abra-dark">Limite total de todos os anexos da inscrição: até 35 MB.</strong>
+              Mesmas especificações, em orientação vertical.
+            </p>
+            <p class="upload-size-limit-notice text-xs text-amber-800 font-medium mt-1">
+              Aviso: o limite total de todos os arquivos anexados no formulário é de 35 MB (0,0 MB / 35,0 MB utilizados).
             </p>
             <div id="cartazPreviewBox" class="mt-3"></div>
           </div>
@@ -962,7 +979,7 @@
   </div>
 
   <script>
-    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxavkWKN09j8fhyfd2IFc0dk9zhJBq5eedLVEneOJvaPkCLmLYNVbK4Jk90PnDv0lri/exec';
+    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbxiR9V17uT3VOp_1-m765pM-9kB_e8E_J5-576H5e-fE_xP_w5vM9g/exec';
     const MAX_TOTAL_FILES_BYTES = 35 * 1024 * 1024; // 35 MB
 
     const CATEGORIAS_ART4 = [
@@ -998,72 +1015,38 @@
     ];
 
     let uploadedState = {
-      comprovacao: null,
-      pdf: null,
-      stills: [],
-      cartaz: null
+      comprovacao: null, // { file, name, sizeBytes, sizeLabel, mimeType, url, simulated? }
+      pdf: null,         // { file, name, sizeBytes, sizeLabel, mimeType, simulated? }
+      stills: [],        // Array of { file, name, sizeBytes, mimeType, url, simulated? }
+      cartaz: null       // { file, name, sizeBytes, mimeType, url, simulated? }
     };
 
     let roteiristaCounter = 0;
     let representanteCounter = 0;
     let lastGeneratedPayload = null;
 
+    // Ensures links work cleanly even when the form is embedded inside an iframe
+    function openExternalLink(event, url) {
+      if (!url) return;
+      try {
+        const win = window.open(url, '_blank', 'noopener,noreferrer');
+        if (win) {
+          event.preventDefault();
+        }
+      } catch (err) {
+        // Fallback to standard anchor target="_blank" behavior
+      }
+    }
+
     document.addEventListener('DOMContentLoaded', () => {
       renderCategorias();
       addRoteirista();
       addRepresentante();
       setupEventListeners();
-      updateSection7LinkSenhaRequirement();
-      updateTotalFilesBadge();
+      updateSection7ShortFilmRequirement();
+      updateUploadSizeNotices();
       updateProgress();
     });
-
-    function openExternalDocument(url, event) {
-      if (event) event.preventDefault();
-      try {
-        const win = window.open(url, '_blank', 'noopener,noreferrer');
-        if (!win) {
-          if (window.top && window.top !== window) {
-            window.top.location.href = url;
-          } else {
-            window.location.href = url;
-          }
-        }
-      } catch (e) {
-        window.location.href = url;
-      }
-      return false;
-    }
-
-    function isShortFilmFormat() {
-      return document.getElementById('obra_formato').value === 'Curta-metragem';
-    }
-
-    function updateSection7LinkSenhaRequirement() {
-      const isShort = isShortFilmFormat();
-      const linkReq = document.getElementById('matLinkReqIndicator');
-      const senhaReq = document.getElementById('matSenhaReqIndicator');
-      const linkInput = document.getElementById('mat_link');
-      const senhaInput = document.getElementById('mat_senha');
-
-      if (isShort) {
-        linkReq.className = 'text-red-600 font-bold';
-        linkReq.textContent = '*';
-        senhaReq.className = 'text-red-600 font-bold';
-        senhaReq.textContent = '*';
-        linkInput.setAttribute('required', 'required');
-        senhaInput.setAttribute('required', 'required');
-      } else {
-        linkReq.className = 'text-gray-500 font-normal';
-        linkReq.textContent = '(opcional — obrigatório apenas para Curta-metragem)';
-        senhaReq.className = 'text-gray-500 font-normal';
-        senhaReq.textContent = '(opcional — obrigatório apenas para Curta-metragem)';
-        linkInput.removeAttribute('required');
-        senhaInput.removeAttribute('required');
-        clearFieldError(linkInput);
-        clearFieldError(senhaInput);
-      }
-    }
 
     function renderCategorias() {
       const grid = document.getElementById('categoriasGrid');
@@ -1087,6 +1070,34 @@
         return podSeriado && podSeriado.value === 'Sim';
       }
       return false;
+    }
+
+    function isShortFilmFormat() {
+      return document.getElementById('obra_formato').value === 'Curta-metragem';
+    }
+
+    function updateSection7ShortFilmRequirement() {
+      const isShort = isShortFilmFormat();
+      const linkStar = document.getElementById('mat_link_req_star');
+      const senhaStar = document.getElementById('mat_senha_req_star');
+      const linkHint = document.getElementById('mat_link_req_hint');
+      const senhaHint = document.getElementById('mat_senha_req_hint');
+      const linkInput = document.getElementById('mat_link');
+      const senhaInput = document.getElementById('mat_senha');
+
+      if (isShort) {
+        linkStar.classList.remove('hidden');
+        senhaStar.classList.remove('hidden');
+        linkHint.textContent = 'Obrigatório para inscrições no formato Curta-metragem.';
+        senhaHint.textContent = 'Obrigatória para inscrições no formato Curta-metragem.';
+      } else {
+        linkStar.classList.add('hidden');
+        senhaStar.classList.add('hidden');
+        linkHint.textContent = 'Opcional para este formato; obrigatório apenas quando o formato for "Curta-metragem".';
+        senhaHint.textContent = 'Opcional para este formato; obrigatória apenas quando o formato for "Curta-metragem".';
+        clearFieldError(linkInput);
+        clearFieldError(senhaInput);
+      }
     }
 
     function updateSection2Conditionals() {
@@ -1116,7 +1127,7 @@
         ['podcast_num_episodios', 'podcast_duracao_media'].forEach(id => clearFieldError(document.getElementById(id)));
       }
 
-      updateSection7LinkSenhaRequirement();
+      updateSection7ShortFilmRequirement();
       updateAllRoteiristaConditionals();
       updateProgress();
     }
@@ -1413,7 +1424,7 @@
       };
       renderComprovacaoPreview();
       clearContainerError(document.getElementById('wrap_estreia_comprovacao'));
-      updateTotalFilesBadge();
+      updateUploadSizeNotices();
       updateProgress();
     }
 
@@ -1447,7 +1458,7 @@
       uploadedState.comprovacao = null;
       document.getElementById('estreia_comprovacao_file').value = '';
       renderComprovacaoPreview();
-      updateTotalFilesBadge();
+      updateUploadSizeNotices();
       updateProgress();
     }
 
@@ -1463,7 +1474,7 @@
         simulated: false
       };
       renderPdfPreview();
-      updateTotalFilesBadge();
+      updateUploadSizeNotices();
     }
 
     function renderPdfPreview() {
@@ -1482,22 +1493,16 @@
       uploadedState.pdf = null;
       document.getElementById('mat_roteiro_pdf').value = '';
       renderPdfPreview();
-      updateTotalFilesBadge();
+      updateUploadSizeNotices();
     }
 
     function handleStillsUpload(e) {
-      const allFiles = Array.from(e.target.files || []);
+      const allFiles = Array.from(e.target.files);
       if (!allFiles.length) return;
-
-      const wrap = document.getElementById('wrap_mat_stills');
-      if (allFiles.length > 3) {
-        showContainerError(wrap, `Você selecionou ${allFiles.length} imagens. O limite máximo é de 3 imagens; apenas as 3 primeiras foram consideradas.`);
-        showToast('Máximo de 3 imagens permitido. As 3 primeiras foram selecionadas.');
-      } else {
-        clearContainerError(wrap);
-      }
-
       const files = allFiles.slice(0, 3);
+      if (allFiles.length > 3) {
+        showToast('Máximo de 3 imagens permitido. Foram mantidas as 3 primeiras.');
+      }
       uploadedState.stills = files.map(f => ({
         file: f,
         name: f.name,
@@ -1507,6 +1512,8 @@
         simulated: false
       }));
       renderStillsPreview();
+      clearContainerError(document.getElementById('wrap_mat_stills'));
+      updateUploadSizeNotices();
       updateProgress();
     }
 
@@ -1515,7 +1522,7 @@
       const grid = document.getElementById('stillsPreviewGrid');
       const count = uploadedState.stills.length;
       badge.textContent = `${count} / 3 imagens (mín. 1)`;
-      badge.className = count >= 1 && count <= 3
+      badge.className = count >= 1
         ? 'inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800'
         : 'inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-gray-200 text-gray-700';
 
@@ -1536,7 +1543,7 @@
       uploadedState.stills.splice(index, 1);
       if (uploadedState.stills.length === 0) document.getElementById('mat_stills').value = '';
       renderStillsPreview();
-      updateTotalFilesBadge();
+      updateUploadSizeNotices();
       updateProgress();
     }
 
@@ -1553,7 +1560,7 @@
       };
       renderCartazPreview();
       clearContainerError(document.getElementById('wrap_mat_cartaz'));
-      updateTotalFilesBadge();
+      updateUploadSizeNotices();
       updateProgress();
     }
 
@@ -1583,7 +1590,7 @@
       uploadedState.cartaz = null;
       document.getElementById('mat_cartaz').value = '';
       renderCartazPreview();
-      updateTotalFilesBadge();
+      updateUploadSizeNotices();
       updateProgress();
     }
 
@@ -1596,18 +1603,19 @@
       return total;
     }
 
-    function updateTotalFilesBadge() {
-      const badge = document.getElementById('totalFilesSizeBadge');
-      if (!badge) return;
-      const total = getTotalUploadedBytes();
-      badge.textContent = `Total anexos: ${formatBytes(total)} / 35 MB`;
-      if (total > MAX_TOTAL_FILES_BYTES) {
-        badge.className = 'px-3 py-1 rounded-full bg-red-100 text-red-800 border border-red-300 text-xs font-bold tabular-nums';
-      } else if (total > 0) {
-        badge.className = 'px-3 py-1 rounded-full bg-emerald-100 text-emerald-800 text-xs font-bold tabular-nums';
-      } else {
-        badge.className = 'px-3 py-1 rounded-full bg-gray-200 text-gray-800 text-xs font-semibold tabular-nums';
-      }
+    function updateUploadSizeNotices() {
+      const totalBytes = getTotalUploadedBytes();
+      const usedMb = (totalBytes / (1024 * 1024)).toFixed(1);
+      const exceeded = totalBytes > MAX_TOTAL_FILES_BYTES;
+
+      document.querySelectorAll('.upload-size-limit-notice').forEach(el => {
+        el.textContent = exceeded
+          ? `Limite excedido (${usedMb} MB / 35,0 MB): reduza o tamanho dos anexos antes de enviar.`
+          : `Aviso: o limite total de todos os arquivos anexados no formulário é de 35 MB (${usedMb} MB / 35,0 MB utilizados).`;
+        el.className = exceeded
+          ? 'upload-size-limit-notice text-xs text-red-700 font-bold mt-1.5'
+          : 'upload-size-limit-notice text-xs text-amber-800 font-medium mt-1.5';
+      });
     }
 
     function formatBytes(bytes) {
@@ -1874,13 +1882,18 @@
         if (!linkEl.value.trim()) { showFieldError(linkEl, 'Link obrigatório para Curta-metragem.'); errors.push(linkEl); }
         else if (!isValidUrl(linkEl.value)) { showFieldError(linkEl, 'Informe uma URL válida (http/https).'); errors.push(linkEl); }
         checkText('mat_senha', 'Senha de acesso');
+      } else if (linkEl.value.trim() && !isValidUrl(linkEl.value)) {
+        showFieldError(linkEl, 'Informe uma URL válida (http/https).');
+        errors.push(linkEl);
+      }
+
       if (uploadedState.stills.length < 1) {
         const wrap = document.getElementById('wrap_mat_stills');
-        showContainerError(wrap, 'Anexe pelo menos 1 imagem horizontal (mínimo 1 e máximo 3 imagens).');
+        showContainerError(wrap, 'Selecione no mínimo 1 imagem horizontal (de 1 a 3).');
         errors.push(wrap);
       } else if (uploadedState.stills.length > 3) {
         const wrap = document.getElementById('wrap_mat_stills');
-        showContainerError(wrap, `Permitido no máximo 3 imagens horizontais (atual: ${uploadedState.stills.length}).`);
+        showContainerError(wrap, 'Selecione no máximo 3 imagens horizontais (de 1 a 3).');
         errors.push(wrap);
       }
       if (!uploadedState.cartaz) {
@@ -1905,7 +1918,7 @@
     }
 
     function updateProgress() {
-      let total = 20, done = 0;
+      let total = 19, done = 0;
       if (document.getElementById('resp_nome').value.trim()) done++;
       if (document.getElementById('resp_cargo').value.trim()) done++;
       if (isValidEmail(document.getElementById('resp_email').value)) done++;
@@ -1923,9 +1936,8 @@
       if (document.getElementById('estreia_veiculo').value) done++;
       if (uploadedState.comprovacao) done++;
       if (document.querySelectorAll('.cat-checkbox:checked').length > 0) done++;
-      if (document.getElementById('mat_link').value.trim() && uploadedState.stills.length >= 1 && uploadedState.stills.length <= 3 && uploadedState.cartaz) done++;
-      if (document.getElementById('consent_1').checked) done++;
-      if (document.getElementById('consent_2').checked) done++;
+      if (uploadedState.stills.length >= 1 && uploadedState.stills.length <= 3 && uploadedState.cartaz) done++;
+      if (document.getElementById('consent_1').checked && document.getElementById('consent_2').checked) done++;
 
       const pct = Math.min(100, Math.round((done / total) * 100));
       document.getElementById('progressBar').style.width = `${pct}%`;
@@ -2164,13 +2176,13 @@
       visual.innerHTML = `
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
           <div class="p-4 rounded-xl bg-gray-50 border border-gray-200">
-            <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">Seção 1 — Responsável</h4>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">1. Responsável</h4>
             <p class="font-bold text-gray-900">${escapeHtml(data.secao1_responsavel.nome)}</p>
             <p class="text-xs text-gray-600">${escapeHtml(data.secao1_responsavel.cargo)} · ${escapeHtml(data.secao1_responsavel.produtora)}</p>
             <p class="text-xs text-gray-600 mt-1">${escapeHtml(data.secao1_responsavel.email)} · ${escapeHtml(data.secao1_responsavel.telefone)}</p>
           </div>
           <div class="p-4 rounded-xl bg-gray-50 border border-gray-200">
-            <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">Seção 3 — Estreia e Veículo</h4>
+            <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">3. Estreia e Veículo</h4>
             <p class="font-bold text-gray-900">${escapeHtml(data.secao3_estreia.nomeVeiculo)} (${escapeHtml(data.secao3_estreia.veiculo)})</p>
             <p class="text-xs text-gray-600">Data: ${escapeHtml(data.secao3_estreia.data)} · Em 2026: ${escapeHtml(data.secao3_estreia.estreou2026)}</p>
             <p class="text-xs text-gray-600 mt-1">Comprovante: <strong>${escapeHtml(data.secao3_estreia.comprovanteExibicao?.name || '')}</strong></p>
@@ -2178,22 +2190,21 @@
         </div>
 
         <div class="p-4 rounded-xl bg-gray-50 border border-gray-200">
-          <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">Seção 2 — Obra</h4>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">2. Obra</h4>
           <p class="font-bold text-gray-900">${escapeHtml(data.secao2_obra.titulo)} <span class="text-xs font-normal text-gray-600">(${escapeHtml(data.secao2_obra.formato)} · UF: ${escapeHtml(data.secao2_obra.uf)})</span></p>
           <p class="text-xs text-gray-600 mt-1">CPB/Acordo: ${escapeHtml(data.secao2_obra.cpb)}</p>
         </div>
 
         <div class="p-4 rounded-xl bg-amber-50/70 border border-amber-200">
-          <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">Seção 4 — Categorias (${data.secao4_categorias.length})</h4>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">4. Categorias (${data.secao4_categorias.length})</h4>
           <p class="text-xs font-semibold text-gray-900">${escapeHtml(data.secao4_categorias.join(' · '))}</p>
-          ${data.secao4_1_obraAdaptada ? `<p class="text-xs text-gray-700 mt-1.5"><strong>Seção 4.1 — Obra Adaptada:</strong> ${escapeHtml(data.secao4_1_obraAdaptada.tituloOriginal)} (${escapeHtml(data.secao4_1_obraAdaptada.autoriaOriginal)}, ${escapeHtml(data.secao4_1_obraAdaptada.anoOriginal)})</p>` : ''}
         </div>
 
         <div class="p-4 rounded-xl bg-gray-50 border border-gray-200 text-xs space-y-1">
-          <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">Seções 5, 6 e 7 — Equipe e Materiais</h4>
-          <p><strong>Seção 5 — Roteiristas:</strong> ${escapeHtml(data.secao5_roteiristas.map(r => `${r.nomeArtistico} (${r.funcao})`).join(' | '))}</p>
-          <p><strong>Seção 6 — Representantes:</strong> ${escapeHtml(data.secao6_representantes.map(rep => `${rep.nome} (${rep.cargo})`).join(' | '))}</p>
-          <p><strong>Seção 7 — Materiais:</strong> Link: ${escapeHtml(data.secao7_materiais.link || 'Não informado')} · Stills: ${data.secao7_materiais.stillsHorizontais.length} · Cartaz: ${escapeHtml(data.secao7_materiais.cartazVertical?.name || '')}</p>
+          <h4 class="text-xs font-bold uppercase tracking-wider text-abra-goldDark mb-1.5">5, 6 e 7. Equipe e Materiais</h4>
+          <p><strong>Roteiristas:</strong> ${escapeHtml(data.secao5_roteiristas.map(r => `${r.nomeArtistico} (${r.funcao})`).join(' | '))}</p>
+          <p><strong>Representantes:</strong> ${escapeHtml(data.secao6_representantes.map(rep => `${rep.nome} (${rep.cargo})`).join(' | '))}</p>
+          <p><strong>Link:</strong> ${escapeHtml(data.secao7_materiais.link || 'Não informado')} · <strong>Stills:</strong> ${data.secao7_materiais.stillsHorizontais.length} · <strong>Cartaz:</strong> ${escapeHtml(data.secao7_materiais.cartazVertical?.name || '')}</p>
         </div>
       `;
 
@@ -2359,8 +2370,7 @@
 
       uploadedState.stills = [
         { name: 'still_01.jpg', sizeBytes: 150000, mimeType: 'image/jpeg', url: 'https://placehold.co/800x450/1E2025/E5C158?text=Still+01', simulated: true },
-        { name: 'still_02.jpg', sizeBytes: 150000, mimeType: 'image/jpeg', url: 'https://placehold.co/800x450/2A2D34/E5C158?text=Still+02', simulated: true },
-        { name: 'still_03.jpg', sizeBytes: 150000, mimeType: 'image/jpeg', url: 'https://placehold.co/800x450/141518/E5C158?text=Still+03', simulated: true }
+        { name: 'still_02.jpg', sizeBytes: 150000, mimeType: 'image/jpeg', url: 'https://placehold.co/800x450/2A2D34/E5C158?text=Still+02', simulated: true }
       ];
       renderStillsPreview();
 
@@ -2376,7 +2386,7 @@
       document.getElementById('consent_1').checked = true;
       document.getElementById('consent_2').checked = true;
 
-      updateTotalFilesBadge();
+      updateUploadSizeNotices();
       updateProgress();
       showToast('Dados de exemplo preenchidos.');
     }
@@ -2406,8 +2416,8 @@
       renderPdfPreview();
       renderStillsPreview();
       renderCartazPreview();
+      updateUploadSizeNotices();
 
-      updateTotalFilesBadge();
       updateProgress();
       showToast('Formulário limpo.');
     }
