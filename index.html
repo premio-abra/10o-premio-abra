@@ -812,16 +812,16 @@
           <div class="md:col-span-2 p-5 rounded-xl border border-gray-200 bg-gray-50/60" id="wrap_mat_stills">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
               <label for="mat_stills" class="block text-sm font-semibold text-gray-800">
-                3 Imagens horizontais de divulgação / stills <span class="text-red-600">*</span>
+                Imagens horizontais de divulgação / stills, de 1 a 3 <span class="text-red-600">*</span>
               </label>
               <span id="stillsCountBadge" class="inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-gray-200 text-gray-700">
-                0 / 3 imagens
+                0 / 3 imagens (mín. 1)
               </span>
             </div>
             <input type="file" id="mat_stills" name="mat_stills" accept="image/*" multiple
               class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-abra-gold file:text-abra-dark hover:file:bg-abra-goldLight border border-gray-300 bg-white rounded-xl p-1.5 cursor-pointer" />
             <p class="text-xs text-gray-600 mt-1.5">
-              3840×2160 (100 dpi) ou 1920×1248 (300 dpi) — até 3 imagens. <strong class="text-abra-dark">Limite total de todos os anexos da inscrição: até 35 MB.</strong>
+              3840×2160 (100 dpi) ou 1920×1248 (300 dpi) — mínimo de 1 e máximo de 3 imagens (limite total de anexos: 35 MB).
             </p>
             <div id="stillsPreviewGrid" class="mt-3 grid grid-cols-1 sm:grid-cols-3 gap-3"></div>
           </div>
@@ -1486,8 +1486,18 @@
     }
 
     function handleStillsUpload(e) {
-      const files = Array.from(e.target.files).slice(0, 3);
-      if (!files.length) return;
+      const allFiles = Array.from(e.target.files || []);
+      if (!allFiles.length) return;
+
+      const wrap = document.getElementById('wrap_mat_stills');
+      if (allFiles.length > 3) {
+        showContainerError(wrap, `Você selecionou ${allFiles.length} imagens. O limite máximo é de 3 imagens; apenas as 3 primeiras foram consideradas.`);
+        showToast('Máximo de 3 imagens permitido. As 3 primeiras foram selecionadas.');
+      } else {
+        clearContainerError(wrap);
+      }
+
+      const files = allFiles.slice(0, 3);
       uploadedState.stills = files.map(f => ({
         file: f,
         name: f.name,
@@ -1497,8 +1507,6 @@
         simulated: false
       }));
       renderStillsPreview();
-      clearContainerError(document.getElementById('wrap_mat_stills'));
-      updateTotalFilesBadge();
       updateProgress();
     }
 
@@ -1506,12 +1514,10 @@
       const badge = document.getElementById('stillsCountBadge');
       const grid = document.getElementById('stillsPreviewGrid');
       const count = uploadedState.stills.length;
-      badge.textContent = `${count} / 3 imagens`;
-      badge.className = count >= 3
+      badge.textContent = `${count} / 3 imagens (mín. 1)`;
+      badge.className = count >= 1 && count <= 3
         ? 'inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-emerald-100 text-emerald-800'
-        : count > 0
-          ? 'inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-bold bg-amber-100 text-amber-800'
-          : 'inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-gray-200 text-gray-700';
+        : 'inline-flex items-center px-2.5 py-0.5 rounded-full text-xs font-semibold bg-gray-200 text-gray-700';
 
       grid.innerHTML = uploadedState.stills.map((img, i) => `
         <div class="relative rounded-xl overflow-hidden border border-gray-300 bg-white shadow-xs">
@@ -1868,14 +1874,13 @@
         if (!linkEl.value.trim()) { showFieldError(linkEl, 'Link obrigatório para Curta-metragem.'); errors.push(linkEl); }
         else if (!isValidUrl(linkEl.value)) { showFieldError(linkEl, 'Informe uma URL válida (http/https).'); errors.push(linkEl); }
         checkText('mat_senha', 'Senha de acesso');
-      } else if (linkEl.value.trim() && !isValidUrl(linkEl.value)) {
-        showFieldError(linkEl, 'Informe uma URL válida (http/https) ou deixe em branco.');
-        errors.push(linkEl);
-      }
-
-      if (uploadedState.stills.length < 3) {
+      if (uploadedState.stills.length < 1) {
         const wrap = document.getElementById('wrap_mat_stills');
-        showContainerError(wrap, `Selecione 3 imagens horizontais (atual: ${uploadedState.stills.length}).`);
+        showContainerError(wrap, 'Anexe pelo menos 1 imagem horizontal (mínimo 1 e máximo 3 imagens).');
+        errors.push(wrap);
+      } else if (uploadedState.stills.length > 3) {
+        const wrap = document.getElementById('wrap_mat_stills');
+        showContainerError(wrap, `Permitido no máximo 3 imagens horizontais (atual: ${uploadedState.stills.length}).`);
         errors.push(wrap);
       }
       if (!uploadedState.cartaz) {
@@ -1918,8 +1923,7 @@
       if (document.getElementById('estreia_veiculo').value) done++;
       if (uploadedState.comprovacao) done++;
       if (document.querySelectorAll('.cat-checkbox:checked').length > 0) done++;
-      const linkOk = !isShortFilmFormat() || Boolean(document.getElementById('mat_link').value.trim());
-      if (linkOk && uploadedState.stills.length >= 3 && uploadedState.cartaz) done++;
+      if (document.getElementById('mat_link').value.trim() && uploadedState.stills.length >= 1 && uploadedState.stills.length <= 3 && uploadedState.cartaz) done++;
       if (document.getElementById('consent_1').checked) done++;
       if (document.getElementById('consent_2').checked) done++;
 
