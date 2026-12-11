@@ -971,7 +971,7 @@
   </div>
 
   <script>
-    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzjXqNHDU6WslCFiegMwU0IYc2EkmBXYV-C7pX0dtznHoaMBoo-DKM_BVEXzMi_blYp/exec';
+    const APPS_SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyqfIYWdWAk7V3T9qR5c461L0gEzC410URmwBcG9Ru4QdGMRWAsD77-aLphzoqcCb28/exec';
     const MAX_TOTAL_FILES_BYTES = 35 * 1024 * 1024; // 35 MB
 
     const CATEGORIAS_ART4 = [
@@ -2053,7 +2053,9 @@
         secao4_1_obraAdaptada: isAdaptado ? {
           tituloOriginal: document.getElementById('orig_titulo').value.trim(),
           autoriaOriginal: document.getElementById('orig_autoria').value.trim(),
-          anoOriginal: Number(document.getElementById('orig_ano').value),
+          anoOriginal: document.getElementById('orig_ano').value
+            ? Number(document.getElementById('orig_ano').value)
+            : null,
           tipoOriginal: document.getElementById('orig_tipo').value || '',
           observacoes: document.getElementById('orig_observacoes').value.trim() || ''
         } : null,
