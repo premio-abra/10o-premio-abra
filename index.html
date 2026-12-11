@@ -692,7 +692,8 @@
             <label for="orig_ano" class="block text-sm font-semibold text-gray-800 mb-1.5">
               Ano da obra original
             </label>
-            <input type="number" id="orig_ano" name="orig_ano" min="1000" max="2027" placeholder="Ex.: 2019 (opcional)" ... />
+            <input type="number" id="orig_ano" name="orig_ano" min="1000" max="2027" placeholder="Ex.: 2019 (opcional)"
+  class="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
           </div>
 
           <div>
@@ -769,7 +770,7 @@
           <span class="w-7 h-7 rounded-lg bg-abra-dark text-abra-goldLight font-bold text-xs flex items-center justify-center">7</span>
           <div>
             <h2 class="text-base sm:text-lg font-bold text-gray-900">Seção 7 — Acesso e materiais</h2>
-            <p class="text-xs text-gray-500">Link de acesso, roteiro em PDF, stills horizontais e cartaz vertical</p>
+            <p class="text-xs text-gray-500">Link de acesso, interesse em compartilhar roteiro, stills horizontais e cartaz vertical</p>
           </div>
         </div>
 
@@ -893,7 +894,7 @@
         <div>
           <h3 class="font-serif text-xl font-bold text-white">Pronto para concluir a inscrição?</h3>
           <p id="submitStatusText" class="text-xs sm:text-sm text-gray-300 mt-1">
-            Limite total de arquivos: até 35 MB. Após o envio, você verá o protocolo e poderá baixar ou copiar o JSON.
+            Limite total de arquivos: até 35 MB. Após o envio, você verá o protocolo da inscrição.
           </p>
         </div>
         <button type="submit" id="btnSubmitForm" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-abra-gold hover:bg-abra-goldLight text-abra-dark font-bold text-sm sm:text-base transition shadow-lg flex items-center justify-center gap-2 shrink-0 cursor-pointer">
@@ -1477,40 +1478,6 @@
       updateProgress();
     }
 
-    function handlePdfUpload(e) {
-      const file = e.target.files[0];
-      if (!file) return;
-      uploadedState.pdf = {
-        file,
-        name: file.name,
-        sizeBytes: file.size,
-        sizeLabel: formatBytes(file.size),
-        mimeType: file.type || 'application/pdf',
-        simulated: false
-      };
-      renderPdfPreview();
-      updateUploadSizeNotices();
-    }
-
-    function renderPdfPreview() {
-      const box = document.getElementById('pdfFilePreview');
-      const nameEl = document.getElementById('pdfFileName');
-      if (uploadedState.pdf) {
-        box.classList.remove('hidden');
-        nameEl.textContent = `${uploadedState.pdf.name} (${uploadedState.pdf.sizeLabel})`;
-      } else {
-        box.classList.add('hidden');
-        nameEl.textContent = '';
-      }
-    }
-
-    function clearPdfFile() {
-      uploadedState.pdf = null;
-      document.getElementById('mat_roteiro_pdf').value = '';
-      renderPdfPreview();
-      updateUploadSizeNotices();
-    }
-
     function handleStillsUpload(e) {
       const allFiles = Array.from(e.target.files);
       if (!allFiles.length) return;
@@ -1696,7 +1663,6 @@
       document.getElementById('btnAddRepresentante').addEventListener('click', () => addRepresentante());
 
       document.getElementById('estreia_comprovacao_file').addEventListener('change', handleComprovacaoUpload);
-      document.getElementById('mat_roteiro_pdf').addEventListener('change', handlePdfUpload);
       document.getElementById('mat_stills').addEventListener('change', handleStillsUpload);
       document.getElementById('mat_cartaz').addEventListener('change', handleCartazUpload);
 
@@ -1789,12 +1755,12 @@
       }
 
       // Seção 2
+      const formato = document.getElementById('obra_formato').value;
+      const tipo = document.getElementById('obra_tipo').value;
       checkText('obra_titulo', 'Título da obra');
       checkText('obra_formato', 'Formato da obra');
       if (formato !== 'Podcast') checkText('obra_linguagem', 'Linguagem');
       checkText('obra_tipo', 'Tipo de Obra');
-      const formato = document.getElementById('obra_formato').value;
-      const tipo = document.getElementById('obra_tipo').value;
       if (formato === 'Outro') checkText('obra_formato_outro', 'Descrição do formato');
       if (['Longa-metragem', 'Telefilme', 'Curta-metragem'].includes(formato)) checkText('obra_duracao_total', 'Duração total');
       if (['Série', 'Série limitada', 'Telenovela'].includes(formato) || ['Reality Show', 'Variedades'].includes(tipo)) {
@@ -1868,8 +1834,6 @@
         if (!credito.value.trim()) { showFieldError(credito, 'Nome artístico/crédito obrigatório.'); errors.push(credito); }
         if (!funcao.value) { showFieldError(funcao, 'Função/crédito obrigatória.'); errors.push(funcao); }
         if (funcao.value === 'outro' && !funcaoOutro.value.trim()) { showFieldError(funcaoOutro, 'Especifique a função.'); errors.push(funcaoOutro); }
-        if (!email.value.trim() || !isValidEmail(email.value)) { showFieldError(email, 'E-mail válido obrigatório.'); errors.push(email); }
-        if (!tel.value.trim()) { showFieldError(tel, 'Telefone/WhatsApp obrigatório.'); errors.push(tel); }
         if (funcao.value === 'criação' && isWorkSerialized() && !card.querySelector('.rot-criacao-radio:checked')) {
           const wrap = card.querySelector('.rot-criacao-radios');
           showContainerError(wrap, 'Responda Sim ou Não.');
@@ -2329,7 +2293,6 @@
 
       uploadedState = { comprovacao: null, stills: [], cartaz: null };
       renderComprovacaoPreview();
-      renderPdfPreview();
       renderStillsPreview();
       renderCartazPreview();
       updateUploadSizeNotices();
