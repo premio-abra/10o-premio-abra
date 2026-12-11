@@ -2143,13 +2143,13 @@
 
           if (response.ok && resJson && resJson.status === 'success') {
             if (resJson.protocolo) serverProtocol = resJson.protocolo;
-            serverStatusNote = 'Dados salvos na planilha e arquivos enviados para o Google Drive.';
+            serverStatusNote = 'Envio realizado com sucesso!.';
           } else if (resJson && resJson.status === 'error') {
             serverStatusNote = `Aviso do servidor: ${resJson.message || 'verifique o endpoint'}. Resumo e JSON disponíveis abaixo.`;
           } else if (!response.ok) {
             serverStatusNote = `Falha HTTP (${response.status}) ao comunicar com o Apps Script. Resumo e JSON disponíveis abaixo.`;
           } else {
-            serverStatusNote = 'Envio processado pelo servidor; confira a planilha e a pasta no Google Drive.';
+            serverStatusNote = 'Envio processado pelo servidor; peça conferência pelo e-mail premio@abra.art.br para verificar se o envio foi completado.';
           }
         } catch (netErr) {
           serverStatusNote = `Falha de rede/conexão (${netErr.message || 'verifique o endpoint'}). Resumo e JSON disponíveis abaixo.`;
