@@ -85,10 +85,6 @@
 
         <!-- Quick Utility Actions -->
         <div class="flex flex-wrap sm:flex-nowrap md:flex-col gap-2.5 shrink-0">
-          <button type="button" id="btnFillSample" class="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-lg bg-abra-gold hover:bg-abra-goldLight text-abra-dark font-semibold text-xs sm:text-sm transition shadow-md cursor-pointer">
-            <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-            Preencher com dados de exemplo
-          </button>
           <button type="button" id="btnResetForm" class="inline-flex items-center justify-center gap-2 px-4 py-2 rounded-lg bg-abra-slate hover:bg-gray-700 text-gray-200 border border-gray-600 font-medium text-xs sm:text-sm transition cursor-pointer">
             <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"/></svg>
             Limpar formulário
@@ -146,7 +142,7 @@
           <span class="w-7 h-7 rounded-lg bg-abra-gold text-abra-dark font-bold text-xs flex items-center justify-center">0</span>
           <h2 class="text-base sm:text-lg font-semibold text-white">Seção 0 — Abertura</h2>
         </div>
-        <span class="text-xs text-abra-goldLight font-medium">Prazo: 25/01/2027</span>
+        <span class="text-sm sm:text-base text-abra-goldLight font-bold">Prazo: 25/01/2027</span>
       </div>
 
       <div class="p-6 sm:p-8 bg-abra-amberBg/60">
@@ -316,13 +312,13 @@
               class="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
           </div>
 
-          <div>
+          <div id="wrap_obra_linguagem">
             <label for="obra_linguagem" class="block text-sm font-semibold text-gray-800 mb-1.5">
               Linguagem
             </label>
-            <select id="obra_linguagem" name="obra_linguagem"
+            <select id="obra_linguagem" name="obra_linguagem" required
               class="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm bg-white focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition">
-              <option value="">Selecione (opcional)...</option>
+              <option value="">Selecione...</option>
               <option value="Live-action">Live-action</option>
               <option value="Animação">Animação</option>
             </select>
@@ -330,9 +326,9 @@
 
           <div>
             <label for="obra_tipo" class="block text-sm font-semibold text-gray-800 mb-1.5">
-              Tipo de Obra
+              Tipo de Obra <span class="text-red-600">*</span>
             </label>
-            <select id="obra_tipo" name="obra_tipo"
+            <select id="obra_tipo" name="obra_tipo" required
               class="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm bg-white focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition">
               <option value="">Selecione...</option>
               <option value="Ficção">Ficção</option>
@@ -373,7 +369,7 @@
             </div>
             <div>
               <label for="obra_num_episodios" class="block text-sm font-semibold text-gray-800 mb-1.5">
-                Nº de episódios/capítulos da temporada <span class="text-red-600">*</span>
+                Nº de episódios da temporada <span class="text-red-600">*</span>
               </label>
               <input type="number" id="obra_num_episodios" name="obra_num_episodios" min="1" placeholder="Ex.: 8"
                 class="w-full rounded-xl border border-gray-300 bg-white px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
@@ -529,14 +525,6 @@
             </datalist>
           </div>
 
-          <!-- CPB -->
-          <div class="md:col-span-2">
-            <label for="obra_cpb" class="block text-sm font-semibold text-gray-800 mb-1.5">
-              CPB – Certificado de Produto Brasileiro emitido pela Ancine ou comprovação de acordo entre o canal exibidor e a produtora brasileira independente <span class="text-red-600">*</span>
-            </label>
-            <input type="text" id="obra_cpb" name="obra_cpb" required placeholder="Informe o número do CPB ou referência do acordo de produção"
-              class="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
-          </div>
         </div>
       </section>
 
@@ -702,10 +690,9 @@
 
           <div>
             <label for="orig_ano" class="block text-sm font-semibold text-gray-800 mb-1.5">
-              Ano da obra original <span class="text-red-600">*</span>
+              Ano da obra original
             </label>
-            <input type="number" id="orig_ano" name="orig_ano" min="1000" max="2027" placeholder="Ex.: 2019"
-              class="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
+            <input type="number" id="orig_ano" name="orig_ano" min="1000" max="2027" placeholder="Ex.: 2019 (opcional)" ... />
           </div>
 
           <div>
@@ -789,7 +776,7 @@
         <div class="p-6 sm:p-8 grid grid-cols-1 md:grid-cols-2 gap-6">
           <div class="md:col-span-2">
             <label for="mat_link" class="block text-sm font-semibold text-gray-800 mb-1.5">
-              Link para assistir/escutar à obra/roteiro <span id="mat_link_req_star" class="text-red-600 hidden">*</span>
+              Link para assistir/escutar à obra <span id="mat_link_req_star" class="text-red-600 hidden">*</span>
             </label>
             <input type="url" id="mat_link" name="mat_link" placeholder="https://..."
               class="w-full rounded-xl border border-gray-300 px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
@@ -797,7 +784,7 @@
               Obrigatório apenas quando o formato da obra selecionado na Seção 2 for "Curta-metragem".
             </p>
             <p class="text-xs text-gray-600 mt-1 leading-relaxed">
-              Link da obra ou do roteiro com senha para visualização das associadas da ABRA para votação. Para séries/podcasts, preferencialmente link com ao menos o Piloto. Para curtas, o link será disponibilizado à Cardume para seleção dos finalistas.
+              Link da obra com senha para visualização das associadas da ABRA para votação. Para séries/podcasts, preferencialmente link com ao menos o Piloto. Para curtas, o link será disponibilizado à Cardume para seleção dos finalistas.
             </p>
           </div>
 
@@ -812,21 +799,18 @@
             </p>
           </div>
 
-          <div class="p-4 rounded-xl border border-gray-200 bg-gray-50/60" id="wrap_mat_roteiro_pdf">
-            <label for="mat_roteiro_pdf" class="block text-sm font-semibold text-gray-800 mb-1.5">
-              Roteiro em PDF <span class="text-gray-400 font-normal">(opcional)</span>
+          <div class="md:col-span-2 p-4 rounded-xl border border-gray-200 bg-gray-50/60" id="wrap_mat_roteiro_interesse">
+            <label class="flex items-start gap-3 cursor-pointer">
+              <input type="checkbox" id="mat_roteiro_interesse" name="mat_roteiro_interesse" class="mt-0.5 w-4 h-4 rounded border-gray-300 shrink-0" />
+              <span class="text-sm text-gray-800 leading-relaxed font-medium">
+                Tem interesse em compartilhar o roteiro da obra ou do piloto da obra com os votantes?
+              </span>
             </label>
-            <input type="file" id="mat_roteiro_pdf" name="mat_roteiro_pdf" accept=".pdf,application/pdf"
-              class="block w-full text-xs text-gray-600 file:mr-3 file:py-2 file:px-4 file:rounded-lg file:border-0 file:text-xs file:font-semibold file:bg-abra-dark file:text-abra-goldLight hover:file:bg-abra-slate border border-gray-300 bg-white rounded-xl p-1.5 cursor-pointer" />
-            <p class="upload-size-limit-notice text-xs text-amber-800 font-medium mt-1.5">
-              Aviso: o limite total de todos os arquivos anexados no formulário é de 35 MB (0,0 MB / 35,0 MB utilizados).
+            <p class="text-xs text-gray-600 mt-2 ml-7 leading-relaxed">
+              Caso sim, a equipe da Roteiroteca da ABRA entrará em contato para guiar o procedimento de recebimento de roteiros.
             </p>
-            <div id="pdfFilePreview" class="hidden mt-2 flex items-center justify-between px-3 py-1.5 rounded-lg bg-gray-100 text-xs text-gray-700">
-              <span id="pdfFileName" class="truncate font-medium"></span>
-              <button type="button" onclick="clearPdfFile()" class="text-red-600 hover:underline ml-2 shrink-0 cursor-pointer">Remover</button>
-            </div>
           </div>
-
+          
           <div class="md:col-span-2 p-5 rounded-xl border border-gray-200 bg-gray-50/60" id="wrap_mat_stills">
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
               <label for="mat_stills" class="block text-sm font-semibold text-gray-800">
@@ -947,7 +931,7 @@
           <button type="button" id="tabSummaryView" onclick="switchSummaryTab('visual')" class="px-3.5 py-1.5 rounded-lg text-xs font-bold bg-white text-abra-dark shadow-xs cursor-pointer">
             Resumo da Inscrição
           </button>
-          <button type="button" id="tabJsonView" onclick="switchSummaryTab('json')" class="px-3.5 py-1.5 rounded-lg text-xs font-semibold text-gray-600 hover:text-gray-900 cursor-pointer">
+          <button type="button" id="tabJsonView" onclick="switchSummaryTab('json')" class="hidden px-3.5 py-1.5 rounded-lg text-xs font-semibold text-gray-600 hover:text-gray-900 cursor-pointer">
             JSON Estruturado
           </button>
         </div>
@@ -968,10 +952,10 @@
           Fechar resumo
         </button>
         <div class="flex flex-wrap items-center gap-2.5">
-          <button type="button" id="btnCopyJson" class="px-4 py-2.5 rounded-xl bg-abra-slate hover:bg-gray-700 text-white text-xs sm:text-sm font-semibold transition inline-flex items-center gap-1.5 cursor-pointer">
+          <button type="button" id="btnCopyJson" class="hidden px-4 py-2.5 rounded-xl bg-abra-slate hover:bg-gray-700 text-white text-xs sm:text-sm font-semibold transition inline-flex items-center gap-1.5 cursor-pointer">
             Copiar JSON
           </button>
-          <button type="button" id="btnDownloadJson" class="px-5 py-2.5 rounded-xl bg-abra-gold hover:bg-abra-goldLight text-abra-dark text-xs sm:text-sm font-bold transition shadow-md inline-flex items-center gap-1.5 cursor-pointer">
+          <button type="button" id="btnDownloadJson" class="hidden px-5 py-2.5 rounded-xl bg-abra-gold hover:bg-abra-goldLight text-abra-dark text-xs sm:text-sm font-bold transition shadow-md inline-flex items-center gap-1.5 cursor-pointer">
             Baixar JSON
           </button>
         </div>
@@ -1023,7 +1007,6 @@
 
     let uploadedState = {
       comprovacao: null, // { file, name, sizeBytes, sizeLabel, mimeType, url, simulated? }
-      pdf: null,         // { file, name, sizeBytes, sizeLabel, mimeType, simulated? }
       stills: [],        // Array of { file, name, sizeBytes, mimeType, url, simulated? }
       cartaz: null       // { file, name, sizeBytes, mimeType, url, simulated? }
     };
@@ -1125,6 +1108,17 @@
       const formato = document.getElementById('obra_formato').value;
       const tipo = document.getElementById('obra_tipo').value;
 
+      // Linguagem só existe para formatos audiovisuais — esconder em Podcast
+      const wrapLinguagem = document.getElementById('wrap_obra_linguagem');
+      const linguagemEl = document.getElementById('obra_linguagem');
+      if (formato === 'Podcast') {
+        wrapLinguagem.classList.add('hidden');
+        linguagemEl.value = '';
+        clearFieldError(linguagemEl);
+      } else {
+        wrapLinguagem.classList.remove('hidden');
+      }
+            
       const condOutro = document.getElementById('cond_formato_outro');
       if (formato === 'Outro') condOutro.classList.remove('hidden');
       else { condOutro.classList.add('hidden'); clearFieldError(document.getElementById('obra_formato_outro')); }
@@ -1243,17 +1237,17 @@
 
           <div>
             <label class="block text-sm font-semibold text-gray-800 mb-1.5">
-              E-mail <span class="text-red-600">*</span>
+              E-mail
             </label>
-            <input type="email" name="rot_email_${idx}" required placeholder="roteirista@email.com"
+            <input type="email" name="rot_email_${idx}" placeholder="roteirista@email.com"
               class="rot-email w-full rounded-xl border border-gray-300 bg-white px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
           </div>
 
           <div>
             <label class="block text-sm font-semibold text-gray-800 mb-1.5">
-              Telefone/WhatsApp <span class="text-red-600">*</span>
+              Telefone/WhatsApp
             </label>
-            <input type="tel" name="rot_telefone_${idx}" required placeholder="(11) 99999-9999" data-mask="phone"
+            <input type="tel" name="rot_telefone_${idx}" placeholder="(11) 99999-9999" data-mask="phone"
               class="rot-telefone w-full rounded-xl border border-gray-300 bg-white px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
           </div>
 
@@ -1376,7 +1370,7 @@
 
           <div>
             <label class="block text-sm font-semibold text-gray-800 mb-1.5">
-              Telefone <span class="text-red-600">*</span>
+              Telefone/WhatsApp <span class="text-red-600">*</span>
             </label>
             <input type="tel" name="rep_telefone_${idx}" required placeholder="(11) 99999-9999" data-mask="phone"
               class="rep-telefone w-full rounded-xl border border-gray-300 bg-white px-4 py-2.5 text-sm focus:border-abra-gold focus:ring-2 focus:ring-abra-gold/20 outline-none transition" />
@@ -1618,7 +1612,6 @@
     function getTotalUploadedBytes() {
       let total = 0;
       if (uploadedState.comprovacao?.sizeBytes) total += uploadedState.comprovacao.sizeBytes;
-      if (uploadedState.pdf?.sizeBytes) total += uploadedState.pdf.sizeBytes;
       if (uploadedState.cartaz?.sizeBytes) total += uploadedState.cartaz.sizeBytes;
       (uploadedState.stills || []).forEach(s => { if (s.sizeBytes) total += s.sizeBytes; });
       return total;
@@ -1707,7 +1700,6 @@
       document.getElementById('mat_stills').addEventListener('change', handleStillsUpload);
       document.getElementById('mat_cartaz').addEventListener('change', handleCartazUpload);
 
-      document.getElementById('btnFillSample').addEventListener('click', fillSampleData);
       document.getElementById('btnResetForm').addEventListener('click', resetFormData);
       document.getElementById('abraForm').addEventListener('submit', handleFormSubmit);
 
@@ -1799,6 +1791,8 @@
       // Seção 2
       checkText('obra_titulo', 'Título da obra');
       checkText('obra_formato', 'Formato da obra');
+      if (formato !== 'Podcast') checkText('obra_linguagem', 'Linguagem');
+      checkText('obra_tipo', 'Tipo de Obra');
       const formato = document.getElementById('obra_formato').value;
       const tipo = document.getElementById('obra_tipo').value;
       if (formato === 'Outro') checkText('obra_formato_outro', 'Descrição do formato');
@@ -1821,7 +1815,6 @@
       checkText('obra_paises', 'Países de produção');
       checkText('obra_uf', 'UF principal da produção');
       checkText('obra_produtoras', 'Produtoras');
-      checkText('obra_cpb', 'CPB / acordo');
 
       // Seção 3
       const estreiaDataEl = document.getElementById('estreia_data');
@@ -1863,7 +1856,6 @@
       if (isAdaptado) {
         checkText('orig_titulo', 'Título da obra original');
         checkText('orig_autoria', 'Autoria da obra original');
-        checkText('orig_ano', 'Ano da obra original');
       }
 
       // Seção 5
@@ -1946,7 +1938,10 @@
     }
 
     function updateProgress() {
+      const isPodcast = document.getElementById('obra_formato').value === 'Podcast';
       let total = 19, done = 0;
+      if (!isPodcast) total += 1; // obra_linguagem só conta quando visível
+    
       if (document.getElementById('resp_nome').value.trim()) done++;
       if (document.getElementById('resp_cargo').value.trim()) done++;
       if (isValidEmail(document.getElementById('resp_email').value)) done++;
@@ -1955,18 +1950,19 @@
       if (document.getElementById('resp_autorizacao').checked) done++;
       if (document.getElementById('obra_titulo').value.trim()) done++;
       if (document.getElementById('obra_formato').value) done++;
+      if (!isPodcast && document.getElementById('obra_linguagem').value) done++;
+      if (document.getElementById('obra_tipo').value) done++;
       if (document.getElementById('obra_sinopse').value.trim()) done++;
       if (document.getElementById('obra_paises').value.trim()) done++;
       if (document.getElementById('obra_uf').value) done++;
       if (document.getElementById('obra_produtoras').value.trim()) done++;
-      if (document.getElementById('obra_cpb').value.trim()) done++;
       if (document.getElementById('estreia_data').value.trim()) done++;
       if (document.getElementById('estreia_veiculo').value) done++;
       if (uploadedState.comprovacao) done++;
       if (document.querySelectorAll('.cat-checkbox:checked').length > 0) done++;
       if (uploadedState.stills.length >= 1 && uploadedState.stills.length <= 3 && uploadedState.cartaz) done++;
       if (document.getElementById('consent_1').checked && document.getElementById('consent_2').checked) done++;
-
+    
       const pct = Math.min(100, Math.round((done / total) * 100));
       document.getElementById('progressBar').style.width = `${pct}%`;
       document.getElementById('progressText').textContent = `${pct}%`;
@@ -2027,9 +2023,8 @@
         };
       });
 
-      const [comprovanteB64, pdfB64, cartazB64, stillsB64] = await Promise.all([
+      const [comprovanteB64, cartazB64, stillsB64] = await Promise.all([
         fileToBase64Obj(uploadedState.comprovacao),
-        fileToBase64Obj(uploadedState.pdf),
         fileToBase64Obj(uploadedState.cartaz),
         Promise.all((uploadedState.stills || []).map(s => fileToBase64Obj(s)))
       ]);
@@ -2062,7 +2057,6 @@
           direcao: document.getElementById('obra_direcao').value.trim() || '',
           ano: document.getElementById('obra_ano').value ? Number(document.getElementById('obra_ano').value) : null,
           classificacao: document.getElementById('obra_classificacao').value.trim() || '',
-          cpb: document.getElementById('obra_cpb').value.trim(),
           metricas: {
             ...(['Longa-metragem', 'Telefilme', 'Curta-metragem'].includes(formato) ? {
               duracaoTotalMin: Number(document.getElementById('obra_duracao_total').value)
@@ -2104,7 +2098,7 @@
         secao7_materiais: {
           link: document.getElementById('mat_link').value.trim(),
           senha: document.getElementById('mat_senha').value.trim(),
-          roteiroPdf: pdfB64,
+          interesseCompartilharRoteiro: document.getElementById('mat_roteiro_interesse').checked,
           stillsHorizontais: stillsB64,
           cartazVertical: cartazB64,
           observacoes: document.getElementById('mat_observacoes').value.trim() || ''
@@ -2127,7 +2121,7 @@
       if (isSubmitting) {
         statusText.textContent = 'Convertendo arquivos e enviando dados para o servidor do 10º Prêmio ABRA...';
       } else {
-        statusText.textContent = 'Limite total de arquivos: até 35 MB. Após o envio, você verá o protocolo e poderá baixar ou copiar o JSON.';
+        statusText.textContent = 'Limite total de arquivos: até 35 MB. Após o envio, você verá o protocolo da inscrição.';
       }
     }
 
@@ -2313,125 +2307,6 @@
       URL.revokeObjectURL(url);
     }
 
-    function fillSampleData() {
-      document.querySelectorAll('.field-error').forEach(el => el.classList.remove('field-error'));
-      document.querySelectorAll('.error-msg').forEach(el => el.remove());
-      document.querySelectorAll('.ring-red-500').forEach(el => el.classList.remove('ring-2', 'ring-red-500'));
-      document.getElementById('globalErrorBanner').classList.add('hidden');
-
-      document.getElementById('resp_nome').value = 'Camila Ferraz Monteiro';
-      document.getElementById('resp_cargo').value = 'Produtora Executiva';
-      document.getElementById('resp_email').value = 'camila@serrafilmes.com.br';
-      document.getElementById('resp_telefone').value = '(21) 98765-4321';
-      document.getElementById('resp_produtora').value = 'Serra Atlântica Produções Ltda.';
-      document.getElementById('resp_autorizacao').checked = true;
-
-      document.getElementById('obra_titulo').value = 'As Margens do Rio Seco';
-      document.getElementById('obra_titulo_original').value = '';
-      document.getElementById('obra_formato').value = 'Série';
-      document.getElementById('obra_linguagem').value = 'Live-action';
-      document.getElementById('obra_tipo').value = 'Ficção';
-      updateSection2Conditionals();
-
-      document.getElementById('obra_temporada').value = '1';
-      document.getElementById('obra_num_episodios').value = '6';
-      document.getElementById('obra_duracao_episodio').value = '48';
-
-      const sinopseEl = document.getElementById('obra_sinopse');
-      sinopseEl.value = 'Em uma cidade portuária do interior nordestino, o retorno inesperado de uma oceanógrafa após doze anos reabre disputas familiares e ambientais em torno de um complexo industrial.';
-      sinopseEl.dispatchEvent(new Event('input'));
-
-      document.getElementById('obra_paises').value = 'Brasil';
-      document.getElementById('obra_uf').value = 'PE';
-      document.getElementById('obra_produtoras').value = 'Serra Atlântica Produções';
-      document.getElementById('obra_direcao').value = 'Helena Vasconcelos';
-      document.getElementById('obra_ano').value = '2026';
-      document.getElementById('obra_classificacao').value = '14 anos';
-      document.getElementById('obra_cpb').value = 'B2500984100000';
-
-      document.getElementById('estreia_data').value = '14/08/2026';
-      document.querySelector('input[name="estreia_2026"][value="Sim"]').checked = true;
-      document.getElementById('estreia_veiculo').value = 'Streaming ou VOD';
-      updateSection3Conditionals();
-      document.getElementById('estreia_nome_veiculo').value = 'Globoplay';
-
-      uploadedState.comprovacao = {
-        name: 'comprovante_estreia_2026.pdf',
-        sizeBytes: 120000,
-        sizeLabel: '117.2 KB',
-        mimeType: 'application/pdf',
-        isImage: false,
-        url: null,
-        simulated: true
-      };
-      renderComprovacaoPreview();
-
-      document.querySelectorAll('.cat-checkbox').forEach(cb => {
-        cb.checked = (cb.dataset.catId === '8' || cb.dataset.catId === '2');
-      });
-      handleCategoriasChange();
-
-      document.getElementById('orig_titulo').value = 'Crônicas da Maré Baixa';
-      document.getElementById('orig_autoria').value = 'Antônio Carlos Wanderley';
-      document.getElementById('orig_ano').value = '2019';
-      document.getElementById('orig_tipo').value = 'livro';
-      document.getElementById('orig_observacoes').value = 'Adaptação livre dos primeiros contos.';
-
-      document.getElementById('roteiristasContainer').innerHTML = '';
-      roteiristaCounter = 0;
-      addRoteirista({
-        credito: 'Bia Nogueira',
-        funcao: 'criação',
-        email: 'bia.nogueira@roteiro.art.br',
-        telefone: '(81) 99123-4567',
-        criacaoParticipou: 'Sim'
-      });
-
-      document.getElementById('representantesContainer').innerHTML = '';
-      representanteCounter = 0;
-      addRepresentante({
-        nome: 'Camila Ferraz Monteiro',
-        cargo: 'Sócia-Diretora',
-        email: 'camila@serrafilmes.com.br',
-        telefone: '(21) 98765-4321',
-        legal: 'Sim'
-      });
-
-      document.getElementById('mat_link').value = 'https://vimeo.com/showcase/premio-abra-2026';
-      document.getElementById('mat_senha').value = 'ABRA2026#JURADO';
-      document.getElementById('mat_observacoes').value = 'Piloto disponível com legendas.';
-
-      uploadedState.pdf = {
-        name: 'Piloto_Ep01.pdf',
-        sizeBytes: 250000,
-        mimeType: 'application/pdf',
-        simulated: true
-      };
-      renderPdfPreview();
-
-      uploadedState.stills = [
-        { name: 'still_01.jpg', sizeBytes: 150000, mimeType: 'image/jpeg', url: 'https://placehold.co/800x450/1E2025/E5C158?text=Still+01', simulated: true },
-        { name: 'still_02.jpg', sizeBytes: 150000, mimeType: 'image/jpeg', url: 'https://placehold.co/800x450/2A2D34/E5C158?text=Still+02', simulated: true }
-      ];
-      renderStillsPreview();
-
-      uploadedState.cartaz = {
-        name: 'cartaz_vertical.jpg',
-        sizeBytes: 150000,
-        mimeType: 'image/jpeg',
-        url: 'https://placehold.co/450x675/141518/E5C158?text=Cartaz+Vertical',
-        simulated: true
-      };
-      renderCartazPreview();
-
-      document.getElementById('consent_1').checked = true;
-      document.getElementById('consent_2').checked = true;
-
-      updateUploadSizeNotices();
-      updateProgress();
-      showToast('Dados de exemplo preenchidos.');
-    }
-
     function resetFormData() {
       document.getElementById('abraForm').reset();
       document.querySelectorAll('.field-error').forEach(el => el.classList.remove('field-error'));
@@ -2452,7 +2327,7 @@
       representanteCounter = 0;
       addRepresentante();
 
-      uploadedState = { comprovacao: null, pdf: null, stills: [], cartaz: null };
+      uploadedState = { comprovacao: null, stills: [], cartaz: null };
       renderComprovacaoPreview();
       renderPdfPreview();
       renderStillsPreview();
