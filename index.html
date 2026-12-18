@@ -1016,6 +1016,7 @@
     let roteiristaCounter = 0;
     let representanteCounter = 0;
     let lastGeneratedPayload = null;
+    let submissionCompleted = false;   // 🔒 NOVO — flag de "já enviou nesta sessão"
 
     function openExternalLink(event, url) {
       if (!url) return;
@@ -2081,6 +2082,16 @@
       const btn = document.getElementById('btnSubmitForm');
       const label = document.getElementById('submitBtnLabel');
       const statusText = document.getElementById('submitStatusText');
+    
+      // 🔒 Se a inscrição já foi enviada com sucesso, nunca reabilita o botão
+      if (submissionCompleted && !isSubmitting) {
+        btn.disabled = true;
+        btn.classList.add('opacity-60', 'cursor-not-allowed');
+        label.textContent = 'Inscrição já enviada';
+        statusText.textContent = 'Inscrição enviada com sucesso. Recarregue a página (F5) para enviar uma nova inscrição.';
+        return;
+      }
+    
       btn.disabled = isSubmitting;
       btn.classList.toggle('opacity-60', isSubmitting);
       btn.classList.toggle('cursor-not-allowed', isSubmitting);
@@ -2092,8 +2103,46 @@
       }
     }
 
+    function lockFormAfterSuccess(protocolo) {
+      const form = document.getElementById('abraForm');
+      if (!form) return;
+    
+      // Desabilita todos os campos editáveis do formulário
+      form.querySelectorAll('input, select, textarea').forEach(el => {
+        el.disabled = true;
+      });
+    
+      // Botão de envio
+      const btn = document.getElementById('btnSubmitForm');
+      const label = document.getElementById('submitBtnLabel');
+      btn.disabled = true;
+      btn.classList.add('opacity-60', 'cursor-not-allowed');
+      label.textContent = 'Inscrição já enviada';
+    
+      // Botão "Limpar formulário" no header (opcional, mas deixa o estado inequívoco)
+      const resetBtn = document.getElementById('btnResetForm');
+      if (resetBtn) {
+        resetBtn.disabled = true;
+        resetBtn.classList.add('opacity-50', 'cursor-not-allowed');
+        resetBtn.title = 'Recarregue a página para enviar uma nova inscrição';
+      }
+    
+      // Mensagem de status
+      const statusText = document.getElementById('submitStatusText');
+      if (statusText) {
+        statusText.textContent =
+          `Inscrição enviada com sucesso (protocolo ${protocolo}). Recarregue a página (F5) para enviar uma nova inscrição.`;
+      }
+    }
+
     async function handleFormSubmit(e) {
       e.preventDefault();
+        // 🔒 Previne reenvio após sucesso
+        if (submissionCompleted) {
+          console.warn('[ABRA] Formulário já enviado com sucesso nesta sessão. Reenvio ignorado.');
+          return;
+        }
+
       const banner = document.getElementById('globalErrorBanner');
       const errors = validateForm();
 
@@ -2145,6 +2194,9 @@
           if (response.ok && resJson && resJson.status === 'success') {
             if (resJson.protocolo) serverProtocol = resJson.protocolo;
             serverStatusNote = 'Envio realizado com sucesso!.';
+            // 🔒 Marca como enviado com sucesso e trava o formulário
+            submissionCompleted = true;
+            lockFormAfterSuccess(serverProtocol);
           } else if (resJson && resJson.status === 'error') {
             serverStatusNote = `Aviso do servidor: ${resJson.message || 'verifique o endpoint'}. Resumo e JSON disponíveis abaixo.`;
           } else if (!response.ok) {
